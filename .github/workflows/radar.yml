@@ -1,0 +1,62 @@
+name: Radar
+
+on:
+  schedule:
+    # Cron is in UTC. 00:30/06:30/12:30/18:30 UTC = 06:00/12:00/18:00/00:00 IST.
+    # Off the top of the hour, when GitHub's scheduler is busiest and delays runs.
+    - cron: "30 0,6,12,18 * * *"
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: "Seed: mark everything currently listed as seen, post nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run radar
+        env:
+          DISCORD_RADAR_WEBHOOK: ${{ secrets.DISCORD_RADAR_WEBHOOK }}
+          SEED: ${{ inputs.seed }}
+        run: |
+          if [ "$SEED" = "true" ]; then
+            python main.py --seed
+          else
+            python main.py
+          fi
+
+      # Runs even when the radar step failed (e.g. one source was down), so
+      # hackathons that did get posted are remembered and never posted twice.
+      - name: Commit seen.json if it changed
+        if: success() || failure()
+        run: |
+          if git diff --quiet -- seen.json; then
+            echo "seen.json unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen.json
+          git commit -m "Update seen.json"
+          git pull --rebase
+          git push
