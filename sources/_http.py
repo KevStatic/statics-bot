@@ -9,7 +9,8 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-USER_AGENT = "hackathon-radar/0.1 (+python-requests; low-volume, runs every 6h)"
+# Don't put "python-requests" in here: Unstop's bot filter answers 403 to it.
+USER_AGENT = "hackathon-radar/0.1 (low-volume, runs every 6h)"
 TIMEOUT = (10, 30)  # (connect, read) seconds
 DELAY = 1.5  # minimum seconds between requests from one client
 
