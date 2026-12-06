@@ -1,0 +1,45 @@
+# Radar rules. Edit, commit, and the next run picks them up.
+
+[filters]
+# Hackathons in these modes are kept wherever they are held.
+# Add "hybrid" to also keep hybrid events abroad that accept online entries.
+always_keep_modes = ["online"]
+
+# Offline and hybrid hackathons are kept only if their location mentions one of
+# these (case-insensitive, whole words, so "India" won't match "Indiana").
+location_keywords = [
+  "India", "Bharat",
+  "Delhi", "New Delhi", "NCR", "Gurugram", "Gurgaon", "Noida",
+  "Mumbai", "Navi Mumbai", "Pune", "Bengaluru", "Bangalore", "Hyderabad",
+  "Chennai", "Kolkata", "Ahmedabad", "Jaipur", "Chandigarh", "Kochi", "Cochin",
+  "Thiruvananthapuram", "Coimbatore", "Indore", "Bhopal", "Lucknow", "Nagpur",
+  "Bhubaneswar", "Patna", "Guwahati", "Goa", "Surat", "Vadodara", "Visakhapatnam",
+  "Mysuru", "Mysore", "Dehradun", "Roorkee", "Kanpur", "Varanasi",
+  "Maharashtra", "Karnataka", "Tamil Nadu", "Kerala", "Telangana",
+  "Andhra Pradesh", "Gujarat", "Rajasthan", "Punjab", "Haryana", "Uttar Pradesh",
+  "Uttarakhand", "Madhya Pradesh", "West Bengal", "Odisha", "Bihar", "Assam",
+  "Himachal Pradesh", "Jharkhand", "Chhattisgarh",
+]
+
+# Keep offline/hybrid hackathons that give no location at all. Devfolio and
+# Unstop sometimes leave it blank, and those are almost always in India.
+keep_unknown_location = true
+
+# Drop hackathons whose end date has passed.
+drop_ended = true
+
+# Drop hackathons whose registration deadline has passed.
+drop_registration_closed = true
+
+[dedupe]
+# How alike two normalised titles must be (0-1) to count as the same hackathon
+# listed on two platforms. Their dates must also overlap.
+title_similarity = 0.88
+# Slack when comparing dates, for timezones and date-only sources.
+date_tolerance_days = 1
+# Forget seen.json entries this many days after the hackathon ended.
+prune_after_days = 90
+
+[sources]
+# Source modules to skip, by NAME, e.g. ["unstop"].
+disabled = []
