@@ -167,6 +167,14 @@
     "title": "Minefesto 2K27",
     "url": "https://minefesto2k27.devfolio.co/"
   },
+  "devfolio:off-the-way": {
+    "end": "2027-05-01T18:29:00+00:00",
+    "first_seen": "2026-12-07T08:50:10+00:00",
+    "source": "devfolio",
+    "start": "2027-04-30T06:30:00+00:00",
+    "title": "Off The Way",
+    "url": "https://off-the-way.devfolio.co/"
+  },
   "devfolio:promptwaves": {
     "end": "2026-12-10T14:30:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -278,6 +286,14 @@
     "start": "2026-12-10",
     "title": "Arioron Think 2026",
     "url": "https://arioron-think-2026.devpost.com/"
+  },
+  "devpost:artificiathon-2026": {
+    "end": "2026-12-08",
+    "first_seen": "2026-12-07T08:50:10+00:00",
+    "source": "devpost",
+    "start": "2026-11-29",
+    "title": "Artificiathon 2026",
+    "url": "https://artificiathon-2026.devpost.com/"
   },
   "devpost:aws-agentic-msp": {
     "end": "2026-12-11",
@@ -406,6 +422,14 @@
     "start": "2026-12-20",
     "title": "CrackleHacks",
     "url": "https://cracklehacks.devpost.com/"
+  },
+  "devpost:creators-ai-winter-challenge": {
+    "end": "2026-12-07",
+    "first_seen": "2026-12-07T08:50:10+00:00",
+    "source": "devpost",
+    "start": "2026-11-19",
+    "title": "Creators AI Winter Challenge",
+    "url": "https://creators-ai-winter-challenge.devpost.com/"
   },
   "devpost:csaic-hackaithon": {
     "end": "2027-01-11",
@@ -2294,6 +2318,14 @@
     "start": null,
     "title": "HackTheFuture Hackathon",
     "url": "https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918"
+  },
+  "unstop:1839978": {
+    "end": "2027-12-01T00:00:00+05:30",
+    "first_seen": "2026-12-07T08:50:10+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CODEX  Buildathon 2026",
+    "url": "https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978"
   },
   "unstop:1839990": {
     "end": "2027-02-13T18:00:00+05:30",
