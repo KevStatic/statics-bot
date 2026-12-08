@@ -199,6 +199,14 @@
     "title": "Texus 2027",
     "url": "https://texus27.devfolio.co/"
   },
+  "devfolio:thunder-code-season": {
+    "end": "2026-12-18T18:30:00+00:00",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "devfolio",
+    "start": "2026-12-10T18:30:00+00:00",
+    "title": "Thunder Code Season 01",
+    "url": "https://thunder-code-season.devfolio.co/"
+  },
   "devfolio:touch-some-grass": {
     "end": "2027-03-30T18:29:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -262,6 +270,14 @@
     "start": "2026-11-05",
     "title": "AI OpenBuild",
     "url": "https://ai-openbuild.devpost.com/"
+  },
+  "devpost:ai-sprouts-winter-hackathon": {
+    "end": "2026-12-13",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "devpost",
+    "start": "2026-12-12",
+    "title": "AI Sprouts Winter Hackathon",
+    "url": "https://ai-sprouts-winter-hackathon.devpost.com/"
   },
   "devpost:aiforhumanimpact": {
     "end": "2027-02-13",
@@ -382,6 +398,15 @@
     "start": "2026-07-16",
     "title": "Code for Humanity",
     "url": "https://code-for-humanity.devpost.com/"
+  },
+  "devpost:codeathon-27": {
+    "duplicate_of": "unstop:1800622",
+    "end": "2027-01-06",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "devpost",
+    "start": "2026-12-07",
+    "title": "Codeathon '27",
+    "url": "https://codeathon-27.devpost.com/"
   },
   "devpost:codegeist2026": {
     "end": "2026-12-22",
@@ -2094,6 +2119,14 @@
     "title": "Dry Run: DSA Challenge",
     "url": "https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921"
   },
+  "unstop:1830666": {
+    "end": "2026-12-25T23:59:00+05:30",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "VishwaNova 2.0",
+    "url": "https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-pune-maharashtra-1830666"
+  },
   "unstop:1830705": {
     "end": "2027-01-07T10:00:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2343,6 +2376,14 @@
     "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
     "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412"
   },
+  "unstop:1840666": {
+    "end": "2026-12-13T23:59:00+05:30",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DCC Hackathon 2026 – CyberStrike | ROOT PROBE",
+    "url": "https://unstop.com/hackathons/dcc-hackathon-2026-cyberstrike-root-probe-jai-hind-college-mumbai-maharashtra-1840666"
+  },
   "unstop:1841214": {
     "end": "2027-01-31T07:49:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2455,6 +2496,14 @@
     "title": "Build & Hired Sprint",
     "url": "https://unstop.com/hackathons/build-hired-sprint-workelate-1844651"
   },
+  "unstop:1844833": {
+    "end": "2027-01-28T09:00:00+05:30",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "WCE Hackathon 2027",
+    "url": "https://unstop.com/hackathons/wce-hackathon-2027-walchand-college-of-engineering-1844833"
+  },
   "unstop:1844897": {
     "end": "2027-01-02T13:00:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2494,5 +2543,45 @@
     "start": null,
     "title": "PROJECT ZERO 2027 | International 36-Hour Online Hackathon – From Zero to Startup",
     "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-from-zero-to-startup-code-a-nova-1846518"
+  },
+  "unstop:1847086": {
+    "end": "2026-12-18T20:00:00+05:30",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Gronex Engineering Cup #2: Production Incident Debugging Contest",
+    "url": "https://unstop.com/hackathons/gronex-engineering-cup-2-production-incident-debugging-contest-gronex-1847086"
+  },
+  "unstop:1847820": {
+    "end": "2027-01-08T10:01:59+05:30",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "MeetAndHack Hackathon",
+    "url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820"
+  },
+  "unstop:1848111": {
+    "end": "2026-12-11T17:00:00+05:30",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CODEHIVE OPEN TOURNAMENT",
+    "url": "https://unstop.com/hackathons/codehive-open-tournament-code-hive-1848111"
+  },
+  "unstop:1848499": {
+    "end": "2026-12-08T17:00:00+05:30",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "IPL 25.0",
+    "url": "https://unstop.com/hackathons/ipl-250-the-nie-ieee-student-branch-1848499"
+  },
+  "unstop:1848639": {
+    "end": "2026-12-09T22:00:00+05:30",
+    "first_seen": "2026-12-08T02:29:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Promptwar hack2skill",
+    "url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639"
   }
 }
