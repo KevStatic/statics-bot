@@ -456,6 +456,14 @@
     "title": "Creators AI Winter Challenge",
     "url": "https://creators-ai-winter-challenge.devpost.com/"
   },
+  "devpost:csai-research-winter-26": {
+    "end": "2026-12-31",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "devpost",
+    "start": "2026-12-08",
+    "title": "CSAI RESEARCH | WINTER 26",
+    "url": "https://csai-research-winter-26.devpost.com/"
+  },
   "devpost:csaic-hackaithon": {
     "end": "2027-01-11",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -940,6 +948,14 @@
     "title": "Twilio Voice AI Hackathon",
     "url": "https://twilio.devpost.com/"
   },
+  "devpost:ugreenhackathon": {
+    "end": "2026-12-16",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "devpost",
+    "start": "2026-10-22",
+    "title": "UGREEN Hackathon 2026 on AI NAS",
+    "url": "https://ugreenhackathon.devpost.com/"
+  },
   "devpost:unihacks-youth": {
     "end": "2027-01-25",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -1003,6 +1019,14 @@
     "start": null,
     "title": "AETHOS - Day Zero",
     "url": "https://unstop.com/hackathons/aethos-day-zero-together-we-solve-1730263"
+  },
+  "unstop:1730325": {
+    "end": "2027-02-06T16:00:00+05:30",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Craft N Code (UP)",
+    "url": "https://unstop.com/hackathons/craft-n-code-up-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhu-1730325"
   },
   "unstop:1735451": {
     "end": "2027-02-06T16:01:00+05:30",
@@ -1589,6 +1613,14 @@
     "start": null,
     "title": "Code Red",
     "url": "https://unstop.com/hackathons/code-red-solutions-2k27-army-institute-of-technology-ait-pune-1801200"
+  },
+  "unstop:1801235": {
+    "end": "2027-01-15T18:00:00+05:30",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "OrbitX - Premier Hackathon by Cosmos: The Science Club",
+    "url": "https://unstop.com/hackathons/orbitx-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipur-1801235"
   },
   "unstop:1802089": {
     "end": "2027-03-06T15:00:00+05:30",
@@ -2496,6 +2528,14 @@
     "title": "Build & Hired Sprint",
     "url": "https://unstop.com/hackathons/build-hired-sprint-workelate-1844651"
   },
+  "unstop:1844747": {
+    "end": "2026-12-13T16:00:00+05:30",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Comminent presents Hacker Town",
+    "url": "https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747"
+  },
   "unstop:1844833": {
     "end": "2027-01-28T09:00:00+05:30",
     "first_seen": "2026-12-08T02:29:26+00:00",
@@ -2560,6 +2600,14 @@
     "title": "MeetAndHack Hackathon",
     "url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820"
   },
+  "unstop:1847928": {
+    "end": "2027-02-21T23:59:00+05:30",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Ingenium PRAGYAN'27 - Hardware Hackathon",
+    "url": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928"
+  },
   "unstop:1848111": {
     "end": "2026-12-11T17:00:00+05:30",
     "first_seen": "2026-12-08T02:29:26+00:00",
@@ -2583,5 +2631,37 @@
     "start": null,
     "title": "Promptwar hack2skill",
     "url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639"
+  },
+  "unstop:1848793": {
+    "end": "2027-01-15T09:01:00+05:30",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "TECHNIKA ’27",
+    "url": "https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793"
+  },
+  "unstop:1849209": {
+    "end": "2026-12-20T00:00:00+05:30",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Skillinf App Design Challenge 2026 – Design the Future of Skillinf",
+    "url": "https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-skillinf-skillinf-1849209"
+  },
+  "unstop:1849795": {
+    "end": "2026-12-26T19:55:00+05:30",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Java training Re-Exam",
+    "url": "https://unstop.com/hackathons/java-training-re-exam-aditya-university-1849795"
+  },
+  "unstop:1850229": {
+    "end": "2026-12-22T00:00:00+05:30",
+    "first_seen": "2026-12-08T18:58:07+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "BUG2GOLD",
+    "url": "https://unstop.com/hackathons/bug2gold-pragati-engineering-college-pec-surampalem-1850229"
   }
 }
