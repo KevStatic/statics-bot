@@ -432,6 +432,14 @@
     "title": "Open Agentic Web Challenge",
     "url": "https://cognizant-agenticweb.devpost.com/"
   },
+  "devpost:constructed-2026": {
+    "end": "2026-12-29",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "devpost",
+    "start": "2026-12-08",
+    "title": "ConstructEd 2026",
+    "url": "https://constructed-2026.devpost.com/"
+  },
   "devpost:cosmohacks": {
     "end": "2027-01-18",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2560,6 +2568,14 @@
     "title": "Realms 2.0 – National XR Hackathon",
     "url": "https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916"
   },
+  "unstop:1844967": {
+    "end": "2026-12-19T23:59:00+05:30",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hackwise: The Hackathon Event | IRIS'27",
+    "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967"
+  },
   "unstop:1845013": {
     "end": "2027-01-06T10:00:45+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2632,6 +2648,14 @@
     "title": "Promptwar hack2skill",
     "url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639"
   },
+  "unstop:1848744": {
+    "end": "2027-02-07T16:30:00+05:30",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Code Kombat",
+    "url": "https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744"
+  },
   "unstop:1848793": {
     "end": "2027-01-15T09:01:00+05:30",
     "first_seen": "2026-12-08T18:58:07+00:00",
@@ -2639,6 +2663,14 @@
     "start": null,
     "title": "TECHNIKA ’27",
     "url": "https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793"
+  },
+  "unstop:1849206": {
+    "end": "2026-12-20T23:59:00+05:30",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Road Safety Hackathon 2027",
+    "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206"
   },
   "unstop:1849209": {
     "end": "2026-12-20T00:00:00+05:30",
@@ -2663,5 +2695,53 @@
     "start": null,
     "title": "BUG2GOLD",
     "url": "https://unstop.com/hackathons/bug2gold-pragati-engineering-college-pec-surampalem-1850229"
+  },
+  "unstop:1850452": {
+    "end": "2027-01-07T00:00:00+05:30",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "30-Day AI Agent Challenge – Build a Working AI Agent, Get It Verified | OfEd Professionals",
+    "url": "https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452"
+  },
+  "unstop:1850647": {
+    "end": "2026-12-25T00:00:00+05:30",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Bypass CTF",
+    "url": "https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647"
+  },
+  "unstop:1850693": {
+    "end": "2026-12-23T23:12:00+05:30",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hackathon/Codechallenges",
+    "url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693"
+  },
+  "unstop:1850696": {
+    "end": "2026-12-22T00:00:00+05:30",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackCrypt 2.0: Beyond the Red Line",
+    "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696"
+  },
+  "unstop:1850966": {
+    "end": "2026-12-31T12:01:00+05:30",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "JustCodeIt Hackathon",
+    "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966"
+  },
+  "unstop:1851982": {
+    "end": "2026-12-10T15:14:00+05:30",
+    "first_seen": "2026-12-09T11:53:41+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Bug2Gold",
+    "url": "https://unstop.com/hackathons/bug2gold-pragati-university-1851982"
   }
 }
