@@ -561,6 +561,14 @@
     "title": "FrostByte",
     "url": "https://frost-byte.devpost.com/"
   },
+  "devpost:future-materials": {
+    "end": "2026-12-26",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "devpost",
+    "start": "2026-12-10",
+    "title": "Future Materials",
+    "url": "https://future-materials.devpost.com/"
+  },
   "devpost:genhacks-open": {
     "end": "2026-12-26",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -916,6 +924,14 @@
     "title": "SLAY HACKS",
     "url": "https://slayy-hacks.devpost.com/"
   },
+  "devpost:smart-infrastructure": {
+    "end": "2026-12-26",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "devpost",
+    "start": "2026-12-10",
+    "title": "Smart Infrastructure",
+    "url": "https://smart-infrastructure.devpost.com/"
+  },
   "devpost:stem-for-tomorrow": {
     "end": "2026-12-19",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -963,6 +979,15 @@
     "start": "2026-12-06",
     "title": "TechArenaX Vibe Coding Challenge — Season 01",
     "url": "https://techarenax-vcc-s01.devpost.com/"
+  },
+  "devpost:techfiesta-27": {
+    "duplicate_of": "unstop:1842625",
+    "end": "2026-12-20",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "devpost",
+    "start": "2026-12-15",
+    "title": "TechFiesta'27",
+    "url": "https://techfiesta-27.devpost.com/"
   },
   "devpost:teens-in-ai": {
     "end": "2027-02-15",
@@ -1983,6 +2008,14 @@
     "title": "Hack 2027",
     "url": "https://unstop.com/hackathons/hack-2027-saveetha-university-1823379"
   },
+  "unstop:1823424": {
+    "end": "2026-12-20T20:00:00+05:30",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hack Sangram",
+    "url": "https://unstop.com/hackathons/hack-sangram-kernel-10-department-of-information-technology-jadavpur-university-1823424"
+  },
   "unstop:1823604": {
     "end": "2026-12-22T23:59:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2648,6 +2681,14 @@
     "title": "Gronex Engineering Cup #2: Production Incident Debugging Contest",
     "url": "https://unstop.com/hackathons/gronex-engineering-cup-2-production-incident-debugging-contest-gronex-1847086"
   },
+  "unstop:1847292": {
+    "end": "2027-01-15T00:00:00+05:30",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CGCU AgentForge 2027 – Building the Future of Enterprise AI & Autonomous Systems",
+    "url": "https://unstop.com/hackathons/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-autonomous-systems-cgc-university-mohali-1847292"
+  },
   "unstop:1847820": {
     "end": "2027-01-08T10:01:59+05:30",
     "first_seen": "2026-12-08T02:29:26+00:00",
@@ -2808,6 +2849,22 @@
     "title": "Bug2Gold",
     "url": "https://unstop.com/hackathons/bug2gold-pragati-university-1851982"
   },
+  "unstop:1852026": {
+    "end": "2026-12-19T17:00:00+05:30",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "IDC-THINK-WAVE 2026",
+    "url": "https://unstop.com/hackathons/idc-think-wave-2026-zeal-college-of-engineering-and-research-pune-1852026"
+  },
+  "unstop:1852167": {
+    "end": "2027-02-27T17:30:00+05:30",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Code Wars",
+    "url": "https://unstop.com/hackathons/code-wars-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852167"
+  },
   "unstop:1852459": {
     "end": "2026-12-10T20:00:00+05:30",
     "first_seen": "2026-12-10T03:31:30+00:00",
@@ -2832,5 +2889,37 @@
     "start": null,
     "title": "Digital Safety Hackathon 2026 (Sample Listing)",
     "url": "https://unstop.com/hackathons/digital-safety-hackathon-2026-sample-listing-bits-1852528"
+  },
+  "unstop:1852831": {
+    "end": "2026-12-27T20:00:00+05:30",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "AI AGENT HACKATHON 2026",
+    "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831"
+  },
+  "unstop:1853619": {
+    "end": "2026-12-22T23:59:00+05:30",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Neural Nexus AI/ML Hackathon | Elevate 3.0",
+    "url": "https://unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619"
+  },
+  "unstop:1854634": {
+    "end": "2026-12-26T20:30:00+05:30",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DevSprint 2027 - National Online Hackathon",
+    "url": "https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-user-group-jalandhar-1854634"
+  },
+  "unstop:1854919": {
+    "end": "2026-12-24T00:00:00+05:30",
+    "first_seen": "2026-12-10T23:23:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Build With Nova 2.0",
+    "url": "https://unstop.com/hackathons/build-with-nova-20-bridgeye-1854919"
   }
 }
