@@ -698,6 +698,14 @@
     "title": "Innovate for Impact",
     "url": "https://innovate-for-impact-32265.devpost.com/"
   },
+  "devpost:innovation-ai": {
+    "end": "2027-01-22",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "devpost",
+    "start": "2027-01-15",
+    "title": "Innovation AI",
+    "url": "https://innovation-ai.devpost.com/"
+  },
   "devpost:interloop-ai-hackathon": {
     "duplicate_of": "unstop:1842005",
     "end": "2027-01-07",
@@ -802,6 +810,14 @@
     "start": "2027-01-01",
     "title": "MOROCCO DEV CHALLENGE 2027",
     "url": "https://morocco-dev-challenge-2027.devpost.com/"
+  },
+  "devpost:moss-inference-hackathon-blb": {
+    "end": "2027-01-19",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "devpost",
+    "start": "2027-01-13",
+    "title": "Moss Inference Hackathon (Bengaluru Edition)",
+    "url": "https://moss-inference-hackathon-blb.devpost.com/"
   },
   "devpost:neuro-quest": {
     "end": "2026-12-26",
@@ -939,6 +955,14 @@
     "start": "2026-11-30",
     "title": "STEM For Tomorrow",
     "url": "https://stem-for-tomorrow.devpost.com/"
+  },
+  "devpost:students-in-ai-build-challenge": {
+    "end": "2027-02-01",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "devpost",
+    "start": "2027-01-09",
+    "title": "Students in AI Build Challenge",
+    "url": "https://students-in-ai-build-challenge.devpost.com/"
   },
   "devpost:sunnyhacks-jan-2027": {
     "end": "2027-02-01",
@@ -2569,6 +2593,14 @@
     "title": "TechFiesta'27",
     "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625"
   },
+  "unstop:1842626": {
+    "end": "2027-02-13T12:02:07+05:30",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Bitathon 2027",
+    "url": "https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626"
+  },
   "unstop:1843198": {
     "end": "2026-12-26T00:00:17+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2857,6 +2889,14 @@
     "title": "IDC-THINK-WAVE 2026",
     "url": "https://unstop.com/hackathons/idc-think-wave-2026-zeal-college-of-engineering-and-research-pune-1852026"
   },
+  "unstop:1852166": {
+    "end": "2027-02-26T13:00:00+05:30",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "MLCodefest Hackathon",
+    "url": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166"
+  },
   "unstop:1852167": {
     "end": "2027-02-27T17:30:00+05:30",
     "first_seen": "2026-12-10T23:23:34+00:00",
@@ -2898,6 +2938,14 @@
     "title": "AI AGENT HACKATHON 2026",
     "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831"
   },
+  "unstop:1853268": {
+    "end": "2027-01-31T00:00:00+05:30",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "AARAMBH -The HR Hackathon",
+    "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268"
+  },
   "unstop:1853619": {
     "end": "2026-12-22T23:59:00+05:30",
     "first_seen": "2026-12-10T23:23:34+00:00",
@@ -2905,6 +2953,30 @@
     "start": null,
     "title": "Neural Nexus AI/ML Hackathon | Elevate 3.0",
     "url": "https://unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619"
+  },
+  "unstop:1853844": {
+    "end": "2027-02-27T11:59:00+05:30",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Ideathon",
+    "url": "https://unstop.com/hackathons/ideathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853844"
+  },
+  "unstop:1853976": {
+    "end": "2027-02-20T23:59:00+05:30",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Cryptic Hunt",
+    "url": "https://unstop.com/hackathons/cryptic-hunt-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853976"
+  },
+  "unstop:1854332": {
+    "end": "2027-01-02T00:00:00+05:30",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CodeSpark India 2027 – National-Level Hackathon",
+    "url": "https://unstop.com/hackathons/codespark-india-2027-national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332"
   },
   "unstop:1854634": {
     "end": "2026-12-26T20:30:00+05:30",
@@ -2921,5 +2993,13 @@
     "start": null,
     "title": "Build With Nova 2.0",
     "url": "https://unstop.com/hackathons/build-with-nova-20-bridgeye-1854919"
+  },
+  "unstop:1856112": {
+    "end": "2026-12-25T00:00:00+05:30",
+    "first_seen": "2026-12-11T15:39:19+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "EBHIGNA 2K27 Bug2Gold",
+    "url": "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112"
   }
 }
