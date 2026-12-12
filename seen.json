@@ -295,6 +295,14 @@
     "title": "AI for Human Impact",
     "url": "https://aiforhumanimpact.devpost.com/"
   },
+  "devpost:aimlhacktathon2026": {
+    "end": "2026-12-13",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "devpost",
+    "start": "2026-12-12",
+    "title": "Global AI and Robotics Hackathon 2026",
+    "url": "https://aimlhacktathon2026.devpost.com/"
+  },
   "devpost:arbiter-hacks-v1": {
     "end": "2026-12-21",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -826,6 +834,14 @@
     "start": "2026-12-05",
     "title": "NeuroQuest - Exploring the Science of the Mind",
     "url": "https://neuro-quest.devpost.com/"
+  },
+  "devpost:neuroai-hackathon": {
+    "end": "2026-12-27",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "devpost",
+    "start": "2026-12-13",
+    "title": "NeuroAI Hackathon",
+    "url": "https://neuroai-hackathon.devpost.com/"
   },
   "devpost:ovo-hack-48": {
     "end": "2026-12-20",
@@ -1453,6 +1469,14 @@
     "title": "Craft N Code (Odisha)",
     "url": "https://unstop.com/hackathons/craft-n-code-odisha-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1773246"
   },
+  "unstop:1775207": {
+    "end": "2026-12-13T22:00:00+05:30",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CodeClash: The November Nexus 2026",
+    "url": "https://unstop.com/hackathons/codeclash-the-november-nexus-2026-lets-code-community-1775207"
+  },
   "unstop:1776729": {
     "end": "2027-01-30T12:00:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -1525,6 +1549,14 @@
     "start": null,
     "title": "Technova 2027",
     "url": "https://unstop.com/hackathons/technova-2027-burhani-college-mumbai-1786992"
+  },
+  "unstop:1786997": {
+    "end": "2027-01-13T17:30:00+05:30",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Singularity",
+    "url": "https://unstop.com/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997"
   },
   "unstop:1787722": {
     "end": "2027-01-12T08:39:00+05:30",
@@ -2721,6 +2753,14 @@
     "title": "CGCU AgentForge 2027 – Building the Future of Enterprise AI & Autonomous Systems",
     "url": "https://unstop.com/hackathons/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-autonomous-systems-cgc-university-mohali-1847292"
   },
+  "unstop:1847407": {
+    "end": "2027-01-30T23:59:00+05:30",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Sherlock'D : A Detective-Themed CTF Challenge",
+    "url": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407"
+  },
   "unstop:1847820": {
     "end": "2027-01-08T10:01:59+05:30",
     "first_seen": "2026-12-08T02:29:26+00:00",
@@ -2792,6 +2832,14 @@
     "start": null,
     "title": "Skillinf App Design Challenge 2026 – Design the Future of Skillinf",
     "url": "https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-skillinf-skillinf-1849209"
+  },
+  "unstop:1849632": {
+    "end": "2027-02-12T18:00:00+05:30",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "We4Tech 6.5",
+    "url": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632"
   },
   "unstop:1849795": {
     "end": "2026-12-26T19:55:00+05:30",
@@ -2970,6 +3018,14 @@
     "title": "Cryptic Hunt",
     "url": "https://unstop.com/hackathons/cryptic-hunt-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853976"
   },
+  "unstop:1854313": {
+    "end": "2027-02-25T23:59:00+05:30",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Big'O'Battle",
+    "url": "https://unstop.com/hackathons/bigobattle-prometeo-70-indian-institute-of-technology-iit-jodhpur-1854313"
+  },
   "unstop:1854332": {
     "end": "2027-01-02T00:00:00+05:30",
     "first_seen": "2026-12-11T15:39:19+00:00",
@@ -3001,5 +3057,29 @@
     "start": null,
     "title": "EBHIGNA 2K27 Bug2Gold",
     "url": "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112"
+  },
+  "unstop:1856637": {
+    "end": "2026-12-29T23:59:00+05:30",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "First Orbit — Build using Kepler",
+    "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637"
+  },
+  "unstop:1856934": {
+    "end": "2027-01-10T20:00:00+05:30",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "SPICE 01",
+    "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934"
+  },
+  "unstop:1856976": {
+    "end": "2027-01-01T00:00:00+05:30",
+    "first_seen": "2026-12-12T09:52:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackNITR 8.0",
+    "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976"
   }
 }
