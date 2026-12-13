@@ -2376,6 +2376,14 @@
     "title": "DataForge || E-Summit'27",
     "url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285"
   },
+  "unstop:1832324": {
+    "end": "2026-12-31T09:00:00+05:30",
+    "first_seen": "2026-12-13T04:50:08+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ABHINAVA - 2K26",
+    "url": "https://unstop.com/hackathons/abhinava-2k26-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1832324"
+  },
   "unstop:1833609": {
     "end": "2027-01-17T08:00:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -3050,6 +3058,14 @@
     "title": "Build With Nova 2.0",
     "url": "https://unstop.com/hackathons/build-with-nova-20-bridgeye-1854919"
   },
+  "unstop:1855031": {
+    "end": "2027-02-25T23:59:00+05:30",
+    "first_seen": "2026-12-13T04:50:08+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hack'A'Day",
+    "url": "https://unstop.com/hackathons/hackaday-prometeo-70-indian-institute-of-technology-iit-jodhpur-1855031"
+  },
   "unstop:1856112": {
     "end": "2026-12-25T00:00:00+05:30",
     "first_seen": "2026-12-11T15:39:19+00:00",
@@ -3081,5 +3097,37 @@
     "start": null,
     "title": "HackNITR 8.0",
     "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976"
+  },
+  "unstop:1858368": {
+    "end": "2027-01-23T23:59:00+05:30",
+    "first_seen": "2026-12-13T04:50:08+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "EnCode 2027: Code To Innovate",
+    "url": "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368"
+  },
+  "unstop:1859127": {
+    "end": "2026-12-28T00:00:00+05:30",
+    "first_seen": "2026-12-13T04:50:08+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Baloon National Hackathon 2.0",
+    "url": "https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127"
+  },
+  "unstop:1859609": {
+    "end": "2027-01-03T00:00:00+05:30",
+    "first_seen": "2026-12-13T04:50:08+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ASIA Hackathon 2027",
+    "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609"
+  },
+  "unstop:1859718": {
+    "end": "2027-02-28T11:00:00+05:30",
+    "first_seen": "2026-12-13T04:50:08+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hack On-Line",
+    "url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718"
   }
 }
