@@ -223,6 +223,14 @@
     "title": "Winter of Code 6.0",
     "url": "https://woc6.devfolio.co/"
   },
+  "devpost:12-days-of-ai": {
+    "end": "2027-01-14",
+    "first_seen": "2026-12-13T22:08:15+00:00",
+    "source": "devpost",
+    "start": "2026-12-25",
+    "title": "12 days of AI",
+    "url": "https://12-days-of-ai.devpost.com/"
+  },
   "devpost:305codefestdec2026": {
     "end": "2026-12-31",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -754,6 +762,14 @@
     "start": "2027-02-27",
     "title": "delete",
     "url": "https://lancerhacks-x-32289.devpost.com/"
+  },
+  "devpost:larpathon1": {
+    "end": "2026-12-22",
+    "first_seen": "2026-12-13T22:08:15+00:00",
+    "source": "devpost",
+    "start": "2026-12-22",
+    "title": "Larpathon",
+    "url": "https://larpathon1.devpost.com/"
   },
   "devpost:launchlyapp": {
     "end": "2027-02-24",
@@ -3082,6 +3098,15 @@
     "title": "First Orbit — Build using Kepler",
     "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637"
   },
+  "unstop:1856898": {
+    "duplicate_of": "devpost:moss-inference-hackathon-blb",
+    "end": "2027-01-19T17:28:00+05:30",
+    "first_seen": "2026-12-13T22:08:15+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
+    "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898"
+  },
   "unstop:1856934": {
     "end": "2027-01-10T20:00:00+05:30",
     "first_seen": "2026-12-12T09:52:58+00:00",
@@ -3122,6 +3147,14 @@
     "title": "ASIA Hackathon 2027",
     "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609"
   },
+  "unstop:1859645": {
+    "end": "2027-02-03T00:00:00+05:30",
+    "first_seen": "2026-12-13T22:08:15+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ACM CodeNite 2027",
+    "url": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645"
+  },
   "unstop:1859718": {
     "end": "2027-02-28T11:00:00+05:30",
     "first_seen": "2026-12-13T04:50:08+00:00",
@@ -3129,5 +3162,13 @@
     "start": null,
     "title": "Hack On-Line",
     "url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718"
+  },
+  "unstop:1860794": {
+    "end": "2027-02-06T18:36:00+05:30",
+    "first_seen": "2026-12-13T22:08:15+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hacktron 2026",
+    "url": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794"
   }
 }
