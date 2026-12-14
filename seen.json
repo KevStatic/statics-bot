@@ -3170,5 +3170,13 @@
     "start": null,
     "title": "Hacktron 2026",
     "url": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794"
+  },
+  "unstop:1861419": {
+    "end": "2026-12-24T07:00:00+05:30",
+    "first_seen": "2026-12-14T14:48:25+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Robotrix - IEEE Hackathon",
+    "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419"
   }
 }
