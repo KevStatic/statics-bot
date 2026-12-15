@@ -407,6 +407,14 @@
     "title": "checkpoint 1 — games for good",
     "url": "https://checkpoint-1.devpost.com/"
   },
+  "devpost:checkpoint-x-lineage": {
+    "end": "2026-12-27",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "devpost",
+    "start": "2026-12-21",
+    "title": "checkpoint x lineage — unfinished business",
+    "url": "https://checkpoint-x-lineage.devpost.com/"
+  },
   "devpost:cloud9": {
     "end": "2027-01-12",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2264,6 +2272,14 @@
     "title": "Agentic AI Hackathon 2026",
     "url": "https://unstop.com/hackathons/agentic-ai-hackathon-2026-proton-solutions-1828890"
   },
+  "unstop:1829233": {
+    "end": "2026-12-20T04:58:00+05:30",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "TEKZITHON 2027 – National Level 36-Hour Hardware Hackathon",
+    "url": "https://unstop.com/hackathons/tekzithon-2027-national-level-36-hour-hardware-hackathon-st-peters-engineering-college-1829233"
+  },
   "unstop:1829321": {
     "end": "2027-02-03T18:00:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2753,6 +2769,22 @@
     "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
     "url": "https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342"
   },
+  "unstop:1845918": {
+    "end": "2027-01-08T02:24:07+05:30",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Game Jam",
+    "url": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918"
+  },
+  "unstop:1845929": {
+    "end": "2027-01-03T15:00:28+05:30",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Pulse Quest",
+    "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929"
+  },
   "unstop:1846518": {
     "end": "2027-01-10T00:00:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -3163,6 +3195,22 @@
     "title": "Hack On-Line",
     "url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718"
   },
+  "unstop:1860307": {
+    "end": "2026-12-25T00:00:00+05:30",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "AI Agent Innovation Challenge 2026",
+    "url": "https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307"
+  },
+  "unstop:1860594": {
+    "end": "2027-01-11T00:01:00+05:30",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Open Source Code Camp 2.0 – Open-Source Coding Competition",
+    "url": "https://unstop.com/hackathons/open-source-code-camp-20-open-source-coding-competition-atal-bihari-vajpayee-indian-institute-of-information--1860594"
+  },
   "unstop:1860794": {
     "end": "2027-02-06T18:36:00+05:30",
     "first_seen": "2026-12-13T22:08:15+00:00",
@@ -3178,5 +3226,37 @@
     "start": null,
     "title": "Robotrix - IEEE Hackathon",
     "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419"
+  },
+  "unstop:1862855": {
+    "end": "2026-12-20T23:59:00+05:30",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Script Wars 2026",
+    "url": "https://unstop.com/hackathons/script-wars-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1862855"
+  },
+  "unstop:1863062": {
+    "end": "2027-02-12T21:00:00+05:30",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hacknova - National Level Innovation and Technology Hackathon",
+    "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062"
+  },
+  "unstop:1864183": {
+    "end": "2026-12-22T09:45:00+05:30",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackTheData",
+    "url": "https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183"
+  },
+  "unstop:1865177": {
+    "end": "2026-12-24T17:00:00+05:30",
+    "first_seen": "2026-12-15T14:20:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ZŌKEI JAM - 造形",
+    "url": "https://unstop.com/hackathons/zokei-jam-opencode-indian-institute-of-information-technology-iiit-allahabad-1865177"
   }
 }
