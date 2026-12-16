@@ -1205,6 +1205,14 @@
     "title": "Craft N Code (Delhi)",
     "url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233"
   },
+  "unstop:1746234": {
+    "end": "2027-02-06T16:00:00+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Craft N Code (Tamil Nadu)",
+    "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234"
+  },
   "unstop:1746846": {
     "end": "2026-12-31T00:00:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2440,6 +2448,14 @@
     "title": "DATAXSCAPE 2.0",
     "url": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806"
   },
+  "unstop:1835583": {
+    "end": "2027-01-01T00:00:00+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ORIGINATE 2.0",
+    "url": "https://unstop.com/hackathons/originate-20-st-peters-engineering-college-spec-hyderabad-telangana-1835583"
+  },
   "unstop:1836017": {
     "end": "2026-12-28T15:01:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -3267,6 +3283,14 @@
     "title": "Hacknova - National Level Innovation and Technology Hackathon",
     "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062"
   },
+  "unstop:1864011": {
+    "end": "2027-01-06T20:00:00+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
+    "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011"
+  },
   "unstop:1864183": {
     "end": "2026-12-22T09:45:00+05:30",
     "first_seen": "2026-12-15T14:20:35+00:00",
@@ -3323,6 +3347,14 @@
     "title": "The CodeSolstice",
     "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438"
   },
+  "unstop:1867112": {
+    "end": "2026-12-30T00:00:00+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
+    "url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112"
+  },
   "unstop:1867330": {
     "end": "2026-12-27T23:59:00+05:30",
     "first_seen": "2026-12-16T08:47:06+00:00",
@@ -3338,5 +3370,53 @@
     "start": null,
     "title": "AI Product Buildathon",
     "url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352"
+  },
+  "unstop:1867451": {
+    "end": "2026-12-27T23:59:55+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Agentic Product Hackathon",
+    "url": "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451"
+  },
+  "unstop:1867476": {
+    "end": "2026-12-27T23:59:00+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Ai Agent Sprint Hackathon",
+    "url": "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476"
+  },
+  "unstop:1867646": {
+    "end": "2026-12-20T23:59:00+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Cosmothon Junior",
+    "url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646"
+  },
+  "unstop:1867890": {
+    "end": "2026-12-20T10:00:00+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "SuperKreatives Buildathon",
+    "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890"
+  },
+  "unstop:1868053": {
+    "end": "2026-12-26T12:00:32+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Coding in Christmas",
+    "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053"
+  },
+  "unstop:1868505": {
+    "end": "2027-02-06T16:00:05+05:30",
+    "first_seen": "2026-12-16T21:20:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Craft N Code IIT-M BS",
+    "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505"
   }
 }
