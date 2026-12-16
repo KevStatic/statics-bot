@@ -2913,6 +2913,14 @@
     "title": "ChaiAndCode Hackathon",
     "url": "https://unstop.com/hackathons/chaiandcode-hackathon-hackwithpune-1849847"
   },
+  "unstop:1849884": {
+    "end": "2026-12-16T21:40:00+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Java Re-Assessment",
+    "url": "https://unstop.com/hackathons/java-re-assessment-aditya-university-1849884"
+  },
   "unstop:1850229": {
     "end": "2026-12-22T00:00:00+05:30",
     "first_seen": "2026-12-08T18:58:07+00:00",
@@ -3163,6 +3171,14 @@
     "title": "EnCode 2027: Code To Innovate",
     "url": "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368"
   },
+  "unstop:1858769": {
+    "end": "2027-02-11T14:33:04+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "VishwaNova 2.0 - National Level Project Hackathon",
+    "url": "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769"
+  },
   "unstop:1859127": {
     "end": "2026-12-28T00:00:00+05:30",
     "first_seen": "2026-12-13T04:50:08+00:00",
@@ -3227,6 +3243,14 @@
     "title": "Robotrix - IEEE Hackathon",
     "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419"
   },
+  "unstop:1861730": {
+    "end": "2027-01-09T23:59:58+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Innov-AI-thon",
+    "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730"
+  },
   "unstop:1862855": {
     "end": "2026-12-20T23:59:00+05:30",
     "first_seen": "2026-12-15T14:20:35+00:00",
@@ -3258,5 +3282,61 @@
     "start": null,
     "title": "ZŌKEI JAM - 造形",
     "url": "https://unstop.com/hackathons/zokei-jam-opencode-indian-institute-of-information-technology-iiit-allahabad-1865177"
+  },
+  "unstop:1865683": {
+    "end": "2026-12-31T00:00:00+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "XGEN AI",
+    "url": "https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683"
+  },
+  "unstop:1866058": {
+    "end": "2027-01-06T00:01:00+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Shaastra FedEx Hackathon 2027",
+    "url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058"
+  },
+  "unstop:1866367": {
+    "end": "2026-12-24T18:00:00+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "INVENTRA 2026 – National Innovation Hackathon",
+    "url": "https://unstop.com/hackathons/inventra-2026-national-innovation-hackathon-altairx-tech-1866367"
+  },
+  "unstop:1866404": {
+    "end": "2026-12-17T08:00:00+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Code Craft",
+    "url": "https://unstop.com/hackathons/code-craft-anurag-university-1866404"
+  },
+  "unstop:1866438": {
+    "end": "2026-12-30T23:59:00+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "The CodeSolstice",
+    "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438"
+  },
+  "unstop:1867330": {
+    "end": "2026-12-27T23:59:00+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Agentic AI Hackathon",
+    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330"
+  },
+  "unstop:1867352": {
+    "end": "2026-12-27T23:59:12+05:30",
+    "first_seen": "2026-12-16T08:47:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "AI Product Buildathon",
+    "url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352"
   }
 }
