@@ -924,6 +924,14 @@
     "title": "QNX Global Hackathon",
     "url": "https://qnx.devpost.com/"
   },
+  "devpost:qtigertracex": {
+    "end": "2027-01-04",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "devpost",
+    "start": "2027-01-02",
+    "title": "QTigerTraceX",
+    "url": "https://qtigertracex.devpost.com/"
+  },
   "devpost:redditgameofday2026": {
     "end": "2026-12-08",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -2785,6 +2793,22 @@
     "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
     "url": "https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342"
   },
+  "unstop:1845849": {
+    "end": "2027-01-05T23:53:34+05:30",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Enigma CTF",
+    "url": "https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hyderabad-1845849"
+  },
+  "unstop:1845850": {
+    "end": "2027-01-07T05:55:00+05:30",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Code Clash",
+    "url": "https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderabad-1845850"
+  },
   "unstop:1845918": {
     "end": "2027-01-08T02:24:07+05:30",
     "first_seen": "2026-12-15T14:20:35+00:00",
@@ -2792,6 +2816,22 @@
     "start": null,
     "title": "Game Jam",
     "url": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918"
+  },
+  "unstop:1845920": {
+    "end": "2027-01-03T00:00:00+05:30",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Dev Duel",
+    "url": "https://unstop.com/hackathons/dev-duel-elan-nvision-2027-iit-hyderabad-1845920"
+  },
+  "unstop:1845922": {
+    "end": "2027-01-09T17:30:20+05:30",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Blockchain Hackathon",
+    "url": "https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922"
   },
   "unstop:1845929": {
     "end": "2027-01-03T15:00:28+05:30",
@@ -2840,6 +2880,14 @@
     "start": null,
     "title": "MeetAndHack Hackathon",
     "url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820"
+  },
+  "unstop:1847824": {
+    "end": "2027-01-08T14:00:00+05:30",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "SWARM Hackathon",
+    "url": "https://unstop.com/hackathons/swarm-hackathon-sri-shakthi-institute-of-engineeing-and-technology-1847824"
   },
   "unstop:1847928": {
     "end": "2027-02-21T23:59:00+05:30",
@@ -3283,6 +3331,22 @@
     "title": "Hacknova - National Level Innovation and Technology Hackathon",
     "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062"
   },
+  "unstop:1863289": {
+    "end": "2027-01-23T16:00:00+05:30",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HACKnSKY 2027",
+    "url": "https://unstop.com/hackathons/hacknsky-2027-christ-college-of-engineering-irinjalakuda-1863289"
+  },
+  "unstop:1863695": {
+    "end": "2027-01-08T23:00:00+05:30",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Code Guerra 2026",
+    "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695"
+  },
   "unstop:1864011": {
     "end": "2027-01-06T20:00:00+05:30",
     "first_seen": "2026-12-16T21:20:48+00:00",
@@ -3346,6 +3410,14 @@
     "start": null,
     "title": "The CodeSolstice",
     "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438"
+  },
+  "unstop:1866812": {
+    "end": "2027-01-03T00:00:00+05:30",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CADDATHON",
+    "url": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812"
   },
   "unstop:1867112": {
     "end": "2026-12-30T00:00:00+05:30",
@@ -3418,5 +3490,13 @@
     "start": null,
     "title": "Craft N Code IIT-M BS",
     "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505"
+  },
+  "unstop:1868991": {
+    "end": "2027-01-10T00:31:00+05:30",
+    "first_seen": "2026-12-17T06:27:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Innovators Hub Hackathon 2K27",
+    "url": "https://unstop.com/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991"
   }
 }
