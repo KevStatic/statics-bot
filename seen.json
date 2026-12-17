@@ -55,6 +55,14 @@
     "title": "ECLIPSE 7.0",
     "url": "https://eclipse.devfolio.co/"
   },
+  "devfolio:electrothon-9": {
+    "end": "2027-03-07T07:00:00+00:00",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "devfolio",
+    "start": "2027-03-05T06:30:00+00:00",
+    "title": "Electrothon 9.0",
+    "url": "https://electrothon-9.devfolio.co/"
+  },
   "devfolio:goa-buildathon": {
     "end": "2027-01-17T09:00:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -119,6 +127,14 @@
     "title": "hackodisha-6.0",
     "url": "https://hackodisha-6a.devfolio.co/"
   },
+  "devfolio:hackpulse-the-heist": {
+    "end": "2027-01-30T15:30:00+00:00",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "devfolio",
+    "start": "2027-01-29T18:29:00+00:00",
+    "title": "Hackpulse : The heist",
+    "url": "https://hackpulse-the-heist.devfolio.co/"
+  },
   "devfolio:hacksprint-3": {
     "end": "2027-02-06T14:30:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -175,6 +191,14 @@
     "title": "Off The Way",
     "url": "https://off-the-way.devfolio.co/"
   },
+  "devfolio:peakhacks-2027": {
+    "end": "2027-01-17T05:30:00+00:00",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "devfolio",
+    "start": "2027-01-16T05:30:00+00:00",
+    "title": "PeakHacks 2027",
+    "url": "https://peakhacks-2027.devfolio.co/"
+  },
   "devfolio:promptwaves": {
     "end": "2026-12-10T14:30:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -182,6 +206,22 @@
     "start": "2026-12-09T12:30:00+00:00",
     "title": "promptwaves",
     "url": "https://promptwaves.devfolio.co/"
+  },
+  "devfolio:skyvex": {
+    "end": "2027-01-09T18:30:00+00:00",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "devfolio",
+    "start": "2026-12-15T13:00:00+00:00",
+    "title": "SKYVEX'27",
+    "url": "https://skyvex.devfolio.co/"
+  },
+  "devfolio:startup-sengal-2026": {
+    "end": "2027-01-07T10:15:00+00:00",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "devfolio",
+    "start": "2027-01-06T03:00:00+00:00",
+    "title": "Startup Sengal 2027",
+    "url": "https://startup-sengal-2026.devfolio.co/"
   },
   "devfolio:techacks05": {
     "end": "2027-01-16T09:30:00+00:00",
@@ -3194,6 +3234,14 @@
     "title": "Hack'A'Day",
     "url": "https://unstop.com/hackathons/hackaday-prometeo-70-indian-institute-of-technology-iit-jodhpur-1855031"
   },
+  "unstop:1855669": {
+    "end": "2027-01-18T23:59:00+05:30",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "AI-Agentathon",
+    "url": "https://unstop.com/hackathons/ai-agentathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1855669"
+  },
   "unstop:1856112": {
     "end": "2026-12-25T00:00:00+05:30",
     "first_seen": "2026-12-11T15:39:19+00:00",
@@ -3578,5 +3626,37 @@
     "start": null,
     "title": "HackForTomorrow Hackathon",
     "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009"
+  },
+  "unstop:1869836": {
+    "end": "2026-12-29T00:00:00+05:30",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge",
+    "url": "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836"
+  },
+  "unstop:1870094": {
+    "end": "2027-01-04T19:00:00+05:30",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
+    "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094"
+  },
+  "unstop:1870113": {
+    "end": "2027-01-27T10:21:30+05:30",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "BuildWithPrompts Hackathon",
+    "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113"
+  },
+  "unstop:1870719": {
+    "end": "2027-02-15T20:15:00+05:30",
+    "first_seen": "2026-12-17T22:24:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
+    "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719"
   }
 }
