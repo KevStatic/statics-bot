@@ -1,4 +1,12 @@
 {
+  "devfolio:astrathon": {
+    "end": "2027-01-31T06:30:00+00:00",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "devfolio",
+    "start": "2027-01-30T06:30:00+00:00",
+    "title": "Astrathon",
+    "url": "https://astrathon.devfolio.co/"
+  },
   "devfolio:coderave-2": {
     "end": "2027-02-14T11:30:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -55,6 +63,14 @@
     "title": "ECLIPSE 7.0",
     "url": "https://eclipse.devfolio.co/"
   },
+  "devfolio:educathon": {
+    "end": "2027-03-28T10:30:00+00:00",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "devfolio",
+    "start": "2027-03-27T05:30:00+00:00",
+    "title": "EDUC-A-THON '27",
+    "url": "https://educathon.devfolio.co/"
+  },
   "devfolio:electrothon-9": {
     "end": "2027-03-07T07:00:00+00:00",
     "first_seen": "2026-12-17T22:24:28+00:00",
@@ -103,6 +119,14 @@
     "title": "HACK2027",
     "url": "https://hack2027.devfolio.co/"
   },
+  "devfolio:hackcelerate27": {
+    "end": "2027-01-30T04:30:00+00:00",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "devfolio",
+    "start": "2027-01-29T04:30:00+00:00",
+    "title": "HackCelerate'27",
+    "url": "https://hackcelerate27.devfolio.co/"
+  },
   "devfolio:hackfinity27": {
     "end": "2026-12-18T19:30:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -142,6 +166,14 @@
     "start": "2027-02-05T02:30:00+00:00",
     "title": "Hacksprint 3.0",
     "url": "https://hacksprint-3.devfolio.co/"
+  },
+  "devfolio:hacktonix-27": {
+    "end": "2027-03-28T03:30:00+00:00",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "devfolio",
+    "start": "2027-03-27T03:30:00+00:00",
+    "title": "Hacktonix '27",
+    "url": "https://hacktonix-27.devfolio.co/"
   },
   "devfolio:hacktu-8": {
     "end": "2027-02-07T04:30:00+00:00",
@@ -222,6 +254,14 @@
     "start": "2027-01-06T03:00:00+00:00",
     "title": "Startup Sengal 2027",
     "url": "https://startup-sengal-2026.devfolio.co/"
+  },
+  "devfolio:susegad-sprint-1": {
+    "end": "2027-05-14T18:29:00+00:00",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "devfolio",
+    "start": "2027-04-21T18:30:00+00:00",
+    "title": "Susegad Sprint 2027",
+    "url": "https://susegad-sprint-1.devfolio.co/"
   },
   "devfolio:techacks05": {
     "end": "2027-01-16T09:30:00+00:00",
@@ -1308,6 +1348,14 @@
     "start": null,
     "title": "The Arcticathon",
     "url": "https://unstop.com/hackathons/the-arcticathon-bidaya-1759619"
+  },
+  "unstop:1760483": {
+    "end": "2027-01-23T19:00:00+05:30",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "SharkHack 2027",
+    "url": "https://unstop.com/hackathons/sharkhack-2027-impulse-1760483"
   },
   "unstop:1761846": {
     "end": "2027-02-05T00:00:00+05:30",
@@ -3186,6 +3234,14 @@
     "title": "AARAMBH -The HR Hackathon",
     "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268"
   },
+  "unstop:1853486": {
+    "end": "2027-03-24T21:00:00+05:30",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Build Your Bharat",
+    "url": "https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486"
+  },
   "unstop:1853619": {
     "end": "2026-12-22T23:59:00+05:30",
     "first_seen": "2026-12-10T23:23:34+00:00",
@@ -3434,6 +3490,14 @@
     "start": null,
     "title": "Innov-AI-thon",
     "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730"
+  },
+  "unstop:1862660": {
+    "end": "2026-12-24T09:30:01+05:30",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
+    "url": "https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660"
   },
   "unstop:1862838": {
     "end": "2027-01-20T00:00:00+05:30",
@@ -3738,5 +3802,21 @@
     "start": null,
     "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
     "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719"
+  },
+  "unstop:1872132": {
+    "end": "2026-12-22T13:00:00+05:30",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "MCA - Coding Assessment",
+    "url": "https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132"
+  },
+  "unstop:1872189": {
+    "end": "2027-01-20T12:00:50+05:30",
+    "first_seen": "2026-12-18T13:14:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CodeDreamer Hackathon",
+    "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189"
   }
 }
