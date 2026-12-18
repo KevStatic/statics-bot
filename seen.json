@@ -487,6 +487,14 @@
     "title": "checkpoint 1 — games for good",
     "url": "https://checkpoint-1.devpost.com/"
   },
+  "devpost:checkpoint-2": {
+    "end": "2027-07-11",
+    "first_seen": "2026-12-18T22:21:35+00:00",
+    "source": "devpost",
+    "start": "2027-07-09",
+    "title": "checkpoint 2 — build it better",
+    "url": "https://checkpoint-2.devpost.com/"
+  },
   "devpost:checkpoint-x-lineage": {
     "end": "2026-12-27",
     "first_seen": "2026-12-15T14:20:35+00:00",
@@ -938,6 +946,14 @@
     "start": "2027-01-13",
     "title": "Moss Inference Hackathon (Bengaluru Edition)",
     "url": "https://moss-inference-hackathon-blb.devpost.com/"
+  },
+  "devpost:nebiusaibuilderhackathon": {
+    "end": "2027-03-11",
+    "first_seen": "2026-12-18T22:21:35+00:00",
+    "source": "devpost",
+    "start": "2026-12-18",
+    "title": "Nebius AI Builder Hackathon",
+    "url": "https://nebiusaibuilderhackathon.devpost.com/"
   },
   "devpost:neuro-quest": {
     "end": "2026-12-26",
@@ -3531,6 +3547,14 @@
     "title": "HACKnSKY 2027",
     "url": "https://unstop.com/hackathons/hacknsky-2027-christ-college-of-engineering-irinjalakuda-1863289"
   },
+  "unstop:1863433": {
+    "end": "2027-05-15T17:00:00+05:30",
+    "first_seen": "2026-12-18T22:21:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]",
+    "url": "https://unstop.com/hackathons/-swastik-community-1863433"
+  },
   "unstop:1863695": {
     "end": "2027-01-08T23:00:00+05:30",
     "first_seen": "2026-12-17T06:27:26+00:00",
@@ -3803,6 +3827,30 @@
     "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
     "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719"
   },
+  "unstop:1870723": {
+    "end": "2027-01-10T23:59:00+05:30",
+    "first_seen": "2026-12-18T22:21:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
+    "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723"
+  },
+  "unstop:1870928": {
+    "end": "2027-01-03T00:33:00+05:30",
+    "first_seen": "2026-12-18T22:21:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "JoyStix Winter Game Jam",
+    "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928"
+  },
+  "unstop:1871073": {
+    "end": "2027-01-01T23:45:00+05:30",
+    "first_seen": "2026-12-18T22:21:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Inner Circle Hack '26",
+    "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073"
+  },
   "unstop:1872132": {
     "end": "2026-12-22T13:00:00+05:30",
     "first_seen": "2026-12-18T13:14:42+00:00",
@@ -3818,5 +3866,13 @@
     "start": null,
     "title": "CodeDreamer Hackathon",
     "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189"
+  },
+  "unstop:1872338": {
+    "end": "2027-02-21T22:07:00+05:30",
+    "first_seen": "2026-12-18T22:21:35+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DotSlash 10.0 – Beyond the Binary",
+    "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338"
   }
 }
