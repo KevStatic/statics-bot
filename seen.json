@@ -2785,6 +2785,14 @@
     "title": "Build & Hired Sprint",
     "url": "https://unstop.com/hackathons/build-hired-sprint-workelate-1844651"
   },
+  "unstop:1844726": {
+    "end": "2027-01-30T18:00:00+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Nirmaan '27",
+    "url": "https://unstop.com/hackathons/nirmaan-27-mukesh-patel-school-of-technology-management-and-engineering-nmims-mumbai-1844726"
+  },
   "unstop:1844747": {
     "end": "2026-12-13T16:00:00+05:30",
     "first_seen": "2026-12-08T18:58:07+00:00",
@@ -3081,6 +3089,14 @@
     "title": "JustCodeIt Hackathon",
     "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966"
   },
+  "unstop:1851287": {
+    "end": "2027-01-23T20:30:00+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
+    "url": "https://unstop.com/hackathons/incursion-10-one-reality-infinite-possibilities-innovation-diy-club-mits-du-gwalior-1851287"
+  },
   "unstop:1851398": {
     "end": "2026-12-18T17:00:00+05:30",
     "first_seen": "2026-12-10T03:31:30+00:00",
@@ -3226,6 +3242,14 @@
     "title": "Build With Nova 2.0",
     "url": "https://unstop.com/hackathons/build-with-nova-20-bridgeye-1854919"
   },
+  "unstop:1854921": {
+    "end": "2027-01-20T23:59:00+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CodeStorm",
+    "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1854921"
+  },
   "unstop:1855031": {
     "end": "2027-02-25T23:59:00+05:30",
     "first_seen": "2026-12-13T04:50:08+00:00",
@@ -3291,6 +3315,14 @@
     "title": "HackNITR 8.0",
     "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976"
   },
+  "unstop:1857389": {
+    "end": "2027-01-24T22:00:00+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hack Devengers 3.0",
+    "url": "https://unstop.com/hackathons/hack-devengers-30-devengers-1857389"
+  },
   "unstop:1858130": {
     "end": "2027-01-28T16:30:00+05:30",
     "first_seen": "2026-12-17T13:41:55+00:00",
@@ -3355,6 +3387,14 @@
     "title": "AI Agent Innovation Challenge 2026",
     "url": "https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307"
   },
+  "unstop:1860418": {
+    "end": "2027-02-28T12:00:00+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CYBER CYPHER 6.0",
+    "url": "https://unstop.com/hackathons/cyber-cypher-60-taqneeq-190-mukesh-patel-school-of-technology-management-engineering-1860418"
+  },
   "unstop:1860594": {
     "end": "2027-01-11T00:01:00+05:30",
     "first_seen": "2026-12-15T14:20:35+00:00",
@@ -3394,6 +3434,14 @@
     "start": null,
     "title": "Innov-AI-thon",
     "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730"
+  },
+  "unstop:1862838": {
+    "end": "2027-01-20T00:00:00+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Maharashtra Student Innovation Hackathon 2027",
+    "url": "https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838"
   },
   "unstop:1862855": {
     "end": "2026-12-20T23:59:00+05:30",
@@ -3435,6 +3483,14 @@
     "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
     "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011"
   },
+  "unstop:1864049": {
+    "end": "2027-01-24T23:59:23+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackNovax'27",
+    "url": "https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049"
+  },
   "unstop:1864183": {
     "end": "2026-12-22T09:45:00+05:30",
     "first_seen": "2026-12-15T14:20:35+00:00",
@@ -3458,6 +3514,14 @@
     "start": null,
     "title": "ZŌKEI JAM - 造形",
     "url": "https://unstop.com/hackathons/zokei-jam-opencode-indian-institute-of-information-technology-iiit-allahabad-1865177"
+  },
+  "unstop:1865347": {
+    "end": "2027-01-21T23:59:00+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Showdownn",
+    "url": "https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347"
   },
   "unstop:1865683": {
     "end": "2026-12-31T00:00:00+05:30",
@@ -3530,6 +3594,14 @@
     "start": null,
     "title": "Agentic AI Hackathon",
     "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330"
+  },
+  "unstop:1867333": {
+    "end": "2027-03-31T11:05:00+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Open Terminal Season 1",
+    "url": "https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333"
   },
   "unstop:1867352": {
     "end": "2026-12-27T23:59:12+05:30",
@@ -3650,6 +3722,14 @@
     "start": null,
     "title": "BuildWithPrompts Hackathon",
     "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113"
+  },
+  "unstop:1870235": {
+    "end": "2027-02-07T16:15:00+05:30",
+    "first_seen": "2026-12-18T05:48:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HACKASTRA1.0",
+    "url": "https://unstop.com/hackathons/hackastra10-ellusion-the-technical-society-1870235"
   },
   "unstop:1870719": {
     "end": "2027-02-15T20:15:00+05:30",
