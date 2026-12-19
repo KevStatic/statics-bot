@@ -713,6 +713,14 @@
     "title": "GenomeX: Decoding the Blueprint of Life",
     "url": "https://genomex.devpost.com/"
   },
+  "devpost:gil-math-modeling": {
+    "end": "2026-12-27",
+    "first_seen": "2026-12-19T21:37:46+00:00",
+    "source": "devpost",
+    "start": "2026-12-20",
+    "title": "Global Mathematical Modeling & Innovation Challenge",
+    "url": "https://gil-math-modeling.devpost.com/"
+  },
   "devpost:global-fintech-2026": {
     "end": "2026-12-27",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -1123,6 +1131,14 @@
     "start": "2026-11-30",
     "title": "STEM For Tomorrow",
     "url": "https://stem-for-tomorrow.devpost.com/"
+  },
+  "devpost:stem2connect-online-hackathon": {
+    "end": "2026-12-20",
+    "first_seen": "2026-12-19T21:37:46+00:00",
+    "source": "devpost",
+    "start": "2026-10-17",
+    "title": "STEM2Connect AI Hackathon",
+    "url": "https://stem2connect-online-hackathon.devpost.com/"
   },
   "devpost:students-in-ai-build-challenge": {
     "end": "2027-02-01",
@@ -3177,6 +3193,14 @@
     "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
     "url": "https://unstop.com/hackathons/incursion-10-one-reality-infinite-possibilities-innovation-diy-club-mits-du-gwalior-1851287"
   },
+  "unstop:1851375": {
+    "end": "2027-01-07T00:00:16+05:30",
+    "first_seen": "2026-12-19T21:37:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HACKMoR 2027",
+    "url": "https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375"
+  },
   "unstop:1851398": {
     "end": "2026-12-18T17:00:00+05:30",
     "first_seen": "2026-12-10T03:31:30+00:00",
@@ -3890,5 +3914,45 @@
     "start": null,
     "title": "DotSlash 10.0 – Beyond the Binary",
     "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338"
+  },
+  "unstop:1874279": {
+    "end": "2027-01-28T23:59:00+05:30",
+    "first_seen": "2026-12-19T21:37:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027",
+    "url": "https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279"
+  },
+  "unstop:1874325": {
+    "end": "2026-12-23T23:59:00+05:30",
+    "first_seen": "2026-12-19T21:37:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DSA CHALLENGE 2026",
+    "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325"
+  },
+  "unstop:1874819": {
+    "end": "2027-01-22T16:14:07+05:30",
+    "first_seen": "2026-12-19T21:37:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackTheThrone Hackathon",
+    "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819"
+  },
+  "unstop:1874821": {
+    "end": "2027-01-09T22:33:00+05:30",
+    "first_seen": "2026-12-19T21:37:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+    "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821"
+  },
+  "unstop:1874966": {
+    "end": "2027-01-25T23:59:00+05:30",
+    "first_seen": "2026-12-19T21:37:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hack&Chill 4.0",
+    "url": "https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966"
   }
 }
