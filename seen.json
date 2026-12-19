@@ -7,6 +7,14 @@
     "title": "Astrathon",
     "url": "https://astrathon.devfolio.co/"
   },
+  "devfolio:chain-forge": {
+    "end": "2026-12-19T14:30:00+00:00",
+    "first_seen": "2026-12-19T12:40:59+00:00",
+    "source": "devfolio",
+    "start": "2026-12-18T14:30:00+00:00",
+    "title": "Chain Forge",
+    "url": "https://chain-forge.devfolio.co/"
+  },
   "devfolio:coderave-2": {
     "end": "2027-02-14T11:30:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -206,6 +214,14 @@
     "start": "2027-01-30T05:30:00+00:00",
     "title": "Makeathon 9.0",
     "url": "https://makeathon-9.devfolio.co/"
+  },
+  "devfolio:medtech-innovators-challenge": {
+    "end": "2027-02-17T13:00:00+00:00",
+    "first_seen": "2026-12-19T12:40:59+00:00",
+    "source": "devfolio",
+    "start": "2027-02-15T13:00:00+00:00",
+    "title": "MedTech Innovators Challenge",
+    "url": "https://medtech-innovators-challenge.devfolio.co/"
   },
   "devfolio:minefesto2k27": {
     "end": "2027-02-14T00:30:00+00:00",
