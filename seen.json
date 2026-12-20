@@ -103,6 +103,14 @@
     "title": "HACK 6.0",
     "url": "https://hack-1736.devfolio.co/"
   },
+  "devfolio:hack-mas": {
+    "end": "2026-12-30T15:30:00+00:00",
+    "first_seen": "2026-12-20T21:52:29+00:00",
+    "source": "devfolio",
+    "start": "2026-12-29T03:30:00+00:00",
+    "title": "hack-mas",
+    "url": "https://hack-mas.devfolio.co/"
+  },
   "devfolio:hack-nexus": {
     "end": "2027-01-31T11:30:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -1010,6 +1018,14 @@
     "start": "2026-12-13",
     "title": "NeuroAI Hackathon",
     "url": "https://neuroai-hackathon.devpost.com/"
+  },
+  "devpost:nus-fintech-summit-2027": {
+    "end": "2027-01-12",
+    "first_seen": "2026-12-20T21:52:29+00:00",
+    "source": "devpost",
+    "start": "2027-01-08",
+    "title": "NUS FinTech Summit 2027",
+    "url": "https://nus-fintech-summit-2027.devpost.com/"
   },
   "devpost:ovo-hack-48": {
     "end": "2026-12-20",
@@ -3443,6 +3459,14 @@
     "title": "HackNITR 8.0",
     "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976"
   },
+  "unstop:1857150": {
+    "end": "2027-01-14T00:00:30+05:30",
+    "first_seen": "2026-12-20T21:52:29+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "TechNova 2027",
+    "url": "https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150"
+  },
   "unstop:1857389": {
     "end": "2027-01-24T22:00:00+05:30",
     "first_seen": "2026-12-18T05:48:53+00:00",
@@ -3978,6 +4002,14 @@
     "start": null,
     "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
     "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821"
+  },
+  "unstop:1874965": {
+    "end": "2027-02-20T14:00:00+05:30",
+    "first_seen": "2026-12-20T21:52:29+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ML Open | Enyugma '27-IIIT Bhagalpur",
+    "url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965"
   },
   "unstop:1874966": {
     "end": "2027-01-25T23:59:00+05:30",
