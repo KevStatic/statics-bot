@@ -3811,6 +3811,14 @@
     "title": "HackBeyondBorders Hackathon",
     "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247"
   },
+  "unstop:1868499": {
+    "end": "2027-01-15T20:00:00+05:30",
+    "first_seen": "2026-12-20T12:47:05+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Competitive Programming",
+    "url": "https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499"
+  },
   "unstop:1868505": {
     "end": "2027-02-06T16:00:05+05:30",
     "first_seen": "2026-12-16T21:20:48+00:00",
@@ -3947,6 +3955,14 @@
     "title": "DSA CHALLENGE 2026",
     "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325"
   },
+  "unstop:1874736": {
+    "end": "2027-02-01T10:02:13+05:30",
+    "first_seen": "2026-12-20T12:47:05+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackWithUs India 2026 – National Hackathon",
+    "url": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736"
+  },
   "unstop:1874819": {
     "end": "2027-01-22T16:14:07+05:30",
     "first_seen": "2026-12-19T21:37:46+00:00",
@@ -3970,5 +3986,29 @@
     "start": null,
     "title": "Hack&Chill 4.0",
     "url": "https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966"
+  },
+  "unstop:1874967": {
+    "end": "2027-02-19T23:01:00+05:30",
+    "first_seen": "2026-12-20T12:47:05+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+    "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967"
+  },
+  "unstop:1874969": {
+    "end": "2027-02-21T12:00:00+05:30",
+    "first_seen": "2026-12-20T12:47:05+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Codestorm | Enyugma '27-IIIT Bhagalpur",
+    "url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969"
+  },
+  "unstop:1875729": {
+    "end": "2027-01-23T18:00:00+05:30",
+    "first_seen": "2026-12-20T12:47:05+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
+    "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729"
   }
 }
