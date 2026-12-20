@@ -407,6 +407,14 @@
     "title": "Global AI and Robotics Hackathon 2026",
     "url": "https://aimlhacktathon2026.devpost.com/"
   },
+  "devpost:aqxanalyticsfive": {
+    "end": "2027-01-05",
+    "first_seen": "2026-12-20T05:32:16+00:00",
+    "source": "devpost",
+    "start": "2026-12-20",
+    "title": "AQX Sports Analytics Data Bowl 5.0",
+    "url": "https://aqxanalyticsfive.devpost.com/"
+  },
   "devpost:arbiter-hacks-v1": {
     "end": "2026-12-21",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -858,6 +866,14 @@
     "start": "2027-01-01",
     "title": "JanHacks™ 2027",
     "url": "https://janhacks-2027.devpost.com/"
+  },
+  "devpost:jerseyjam": {
+    "end": "2027-01-30",
+    "first_seen": "2026-12-20T05:32:16+00:00",
+    "source": "devpost",
+    "start": "2027-01-23",
+    "title": "JerseyJam",
+    "url": "https://jerseyjam.devpost.com/"
   },
   "devpost:keauhackthis-2027": {
     "end": "2027-04-03",
