@@ -535,6 +535,14 @@
     "title": "checkpoint x lineage — unfinished business",
     "url": "https://checkpoint-x-lineage.devpost.com/"
   },
+  "devpost:civ-advent-mini-ctf-week": {
+    "end": "2026-12-26",
+    "first_seen": "2026-12-21T06:08:26+00:00",
+    "source": "devpost",
+    "start": "2026-12-20",
+    "title": "CiV Advent Mini-CTF Week",
+    "url": "https://civ-advent-mini-ctf-week.devpost.com/"
+  },
   "devpost:cloud9": {
     "end": "2027-01-12",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -946,6 +954,14 @@
     "start": "2027-01-01",
     "title": "MACHINE AGE",
     "url": "https://machineage.devpost.com/"
+  },
+  "devpost:medx-hacks": {
+    "end": "2027-06-17",
+    "first_seen": "2026-12-21T06:08:26+00:00",
+    "source": "devpost",
+    "start": "2027-06-02",
+    "title": "Health Hacks",
+    "url": "https://medx-hacks.devpost.com/"
   },
   "devpost:megahackathon-27": {
     "end": "2027-02-21",
@@ -3482,6 +3498,14 @@
     "start": null,
     "title": "Cloudathon",
     "url": "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130"
+  },
+  "unstop:1858148": {
+    "end": "2027-01-26T23:59:00+05:30",
+    "first_seen": "2026-12-21T06:08:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Evolvers Hyderabad Season 2",
+    "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148"
   },
   "unstop:1858368": {
     "end": "2027-01-23T23:59:00+05:30",
