@@ -1421,6 +1421,14 @@
     "title": "Craft N Code (Maharashtra)",
     "url": "https://unstop.com/hackathons/craft-n-code-maharashtra-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-1747120"
   },
+  "unstop:1747444": {
+    "end": "2027-01-15T00:01:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "National Level Hackathon 2027",
+    "url": "https://unstop.com/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444"
+  },
   "unstop:1755564": {
     "end": "2027-01-17T12:00:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -3715,6 +3723,14 @@
     "title": "Showdownn",
     "url": "https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347"
   },
+  "unstop:1865420": {
+    "end": "2027-02-25T11:59:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackRift",
+    "url": "https://unstop.com/hackathons/hackrift-hoollow-1865420"
+  },
   "unstop:1865683": {
     "end": "2026-12-31T00:00:00+05:30",
     "first_seen": "2026-12-16T08:47:06+00:00",
@@ -3754,6 +3770,14 @@
     "start": null,
     "title": "The CodeSolstice",
     "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438"
+  },
+  "unstop:1866684": {
+    "end": "2027-01-31T09:00:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DEAD NOCTIS CTF",
+    "url": "https://unstop.com/hackathons/dead-noctis-ctf-koneru-lakshmaiah-education-foundation-kl-university-guntur-1866684"
   },
   "unstop:1866770": {
     "end": "2027-01-31T13:00:00+05:30",
@@ -3987,6 +4011,30 @@
     "title": "DotSlash 10.0 – Beyond the Binary",
     "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338"
   },
+  "unstop:1873255": {
+    "end": "2027-02-21T22:00:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DotSlash 10.0 – Beyond the Binary",
+    "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255"
+  },
+  "unstop:1874095": {
+    "end": "2027-01-23T21:00:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "NIRMAAN Hackathon",
+    "url": "https://unstop.com/hackathons/nirmaan-hackathon-gh-raisoni-college-of-engineering-and-management-pune-1874095"
+  },
+  "unstop:1874207": {
+    "end": "2026-12-25T02:00:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "YSecCyber Beginner CTF — 20 Challenges, One Night",
+    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207"
+  },
   "unstop:1874279": {
     "end": "2027-01-28T23:59:00+05:30",
     "first_seen": "2026-12-19T21:37:46+00:00",
@@ -4066,5 +4114,37 @@
     "start": null,
     "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
     "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729"
+  },
+  "unstop:1876152": {
+    "end": "2027-01-11T21:00:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DOOMVERSE Hackathon 2026",
+    "url": "https://unstop.com/hackathons/doomverse-hackathon-2026-invoqe-1876152"
+  },
+  "unstop:1877113": {
+    "end": "2027-02-07T10:00:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "आRAMBH",
+    "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113"
+  },
+  "unstop:1878413": {
+    "end": "2027-01-03T23:59:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Data Analytics Hackathon",
+    "url": "https://unstop.com/hackathons/data-analytics-hackathon-product-space-1878413"
+  },
+  "unstop:1878816": {
+    "end": "2026-12-31T18:29:00+05:30",
+    "first_seen": "2026-12-21T16:00:51+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Brand Rebrand 2026",
+    "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816"
   }
 }
