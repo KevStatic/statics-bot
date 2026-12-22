@@ -4283,5 +4283,21 @@
     "start": null,
     "title": "DATAXSCAPE 2.0",
     "url": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1882093"
+  },
+  "unstop:1882172": {
+    "end": "2027-01-05T00:00:00+05:30",
+    "first_seen": "2026-12-22T23:28:32+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Code Relay",
+    "url": "https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172"
+  },
+  "unstop:1882204": {
+    "end": "2027-01-07T18:00:00+05:30",
+    "first_seen": "2026-12-22T23:28:32+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "VERTEX INNOVATE 2027",
+    "url": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204"
   }
 }
