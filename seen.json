@@ -817,6 +817,14 @@
     "title": "Hackstead: Winterfest",
     "url": "https://hackstead.devpost.com/"
   },
+  "devpost:hackthecure": {
+    "end": "2027-01-02",
+    "first_seen": "2026-12-22T00:57:43+00:00",
+    "source": "devpost",
+    "start": "2026-12-27",
+    "title": "HackTheCure",
+    "url": "https://hackthecure.devpost.com/"
+  },
   "devpost:hackthefashion-global-26": {
     "end": "2026-12-31",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -914,6 +922,14 @@
     "start": "2027-02-27",
     "title": "delete",
     "url": "https://lancerhacks-x-32289.devpost.com/"
+  },
+  "devpost:larpable-pitch-competition": {
+    "end": "2027-02-01",
+    "first_seen": "2026-12-22T00:57:43+00:00",
+    "source": "devpost",
+    "start": "2027-01-25",
+    "title": "Larpable Pitch Competition",
+    "url": "https://larpable-pitch-competition.devpost.com/"
   },
   "devpost:larpathon1": {
     "end": "2026-12-22",
@@ -1276,6 +1292,14 @@
     "start": "2026-11-15",
     "title": "unihacks",
     "url": "https://unihacks-youth.devpost.com/"
+  },
+  "devpost:unitedhacksv10": {
+    "end": "2028-01-09",
+    "first_seen": "2026-12-22T00:57:43+00:00",
+    "source": "devpost",
+    "start": "2028-01-07",
+    "title": "United Hacks V10",
+    "url": "https://unitedhacksv10.devpost.com/"
   },
   "devpost:urbanforge": {
     "end": "2026-12-28",
@@ -4146,5 +4170,29 @@
     "start": null,
     "title": "Brand Rebrand 2026",
     "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816"
+  },
+  "unstop:1879265": {
+    "end": "2026-12-31T00:00:00+05:30",
+    "first_seen": "2026-12-22T00:57:43+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "INNERVE 11",
+    "url": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265"
+  },
+  "unstop:1879273": {
+    "end": "2027-01-21T12:00:00+05:30",
+    "first_seen": "2026-12-22T00:57:43+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "OpenGrid 1.0",
+    "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273"
+  },
+  "unstop:1880128": {
+    "end": "2027-01-06T00:40:00+05:30",
+    "first_seen": "2026-12-22T00:57:43+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "kode kurio",
+    "url": "https://unstop.com/hackathons/kode-kurio-anil-neerukonda-institute-of-technology-and-sciences-1880128"
   }
 }
