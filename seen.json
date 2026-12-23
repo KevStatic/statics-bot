@@ -3539,6 +3539,14 @@
     "title": "TechNova 2027",
     "url": "https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150"
   },
+  "unstop:1857225": {
+    "end": "2027-01-07T22:13:00+05:30",
+    "first_seen": "2026-12-23T23:25:49+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "UEC BuildFest Hackathon 2027",
+    "url": "https://unstop.com/hackathons/uec-buildfest-hackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225"
+  },
   "unstop:1857389": {
     "end": "2027-01-24T22:00:00+05:30",
     "first_seen": "2026-12-18T05:48:53+00:00",
@@ -4236,6 +4244,14 @@
     "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization)",
     "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356"
   },
+  "unstop:1877958": {
+    "end": "2027-02-17T23:59:00+05:30",
+    "first_seen": "2026-12-23T23:25:49+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+    "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958"
+  },
   "unstop:1878358": {
     "end": "2027-01-21T00:00:00+05:30",
     "first_seen": "2026-12-22T14:30:25+00:00",
@@ -4275,6 +4291,14 @@
     "start": null,
     "title": "OpenGrid 1.0",
     "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273"
+  },
+  "unstop:1880095": {
+    "end": "2027-01-02T00:18:00+05:30",
+    "first_seen": "2026-12-23T23:25:49+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
+    "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095"
   },
   "unstop:1880128": {
     "end": "2027-01-06T00:40:00+05:30",
@@ -4332,6 +4356,14 @@
     "title": "DATAXSCAPE 2.0",
     "url": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1882093"
   },
+  "unstop:1882095": {
+    "end": "2027-01-03T15:00:00+05:30",
+    "first_seen": "2026-12-23T23:25:49+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "UNBound 1.0: 24-Hour Hackathon",
+    "url": "https://unstop.com/hackathons/unbound-10-24-hour-hackathon-vit-bhopal-university-vit-bhopal-1882095"
+  },
   "unstop:1882172": {
     "end": "2027-01-05T00:00:00+05:30",
     "first_seen": "2026-12-22T23:28:32+00:00",
@@ -4388,6 +4420,14 @@
     "title": "Alice, Bob, Go!",
     "url": "https://unstop.com/hackathons/alice-bob-go-lnm-institute-of-information-technology-lnmiit-jaipur-1883946"
   },
+  "unstop:1883949": {
+    "end": "2027-01-21T00:00:00+05:30",
+    "first_seen": "2026-12-23T23:25:49+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "LNMHacks 9.0: Hackathon",
+    "url": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949"
+  },
   "unstop:1883952": {
     "end": "2027-01-21T00:00:00+05:30",
     "first_seen": "2026-12-23T14:14:48+00:00",
@@ -4395,5 +4435,21 @@
     "start": null,
     "title": "LNMHacks 9.0: CTF 4.O",
     "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952"
+  },
+  "unstop:1884677": {
+    "end": "2027-01-21T00:00:00+05:30",
+    "first_seen": "2026-12-23T23:25:49+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Product Management Hackathon",
+    "url": "https://unstop.com/hackathons/product-management-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884677"
+  },
+  "unstop:1884813": {
+    "end": "2027-01-21T00:00:00+05:30",
+    "first_seen": "2026-12-23T23:25:49+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "QuantAI Hackathon",
+    "url": "https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813"
   }
 }
