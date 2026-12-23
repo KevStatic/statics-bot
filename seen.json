@@ -1035,6 +1035,14 @@
     "title": "Nebius AI Builder Hackathon",
     "url": "https://nebiusaibuilderhackathon.devpost.com/"
   },
+  "devpost:neighborhood-hacks-access-27": {
+    "end": "2027-01-19",
+    "first_seen": "2026-12-23T06:27:06+00:00",
+    "source": "devpost",
+    "start": "2027-01-15",
+    "title": "Neighborhood Hacks: Accessibility Challenge 2027",
+    "url": "https://neighborhood-hacks-access-27.devpost.com/"
+  },
   "devpost:neuro-quest": {
     "end": "2026-12-26",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -4034,6 +4042,14 @@
     "start": null,
     "title": "Inner Circle Hack '26",
     "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073"
+  },
+  "unstop:1871933": {
+    "end": "2027-01-20T10:00:00+05:30",
+    "first_seen": "2026-12-23T06:27:06+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HACKWARTS – The Wizarding Hackathon",
+    "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933"
   },
   "unstop:1872132": {
     "end": "2026-12-22T13:00:00+05:30",
