@@ -4179,6 +4179,22 @@
     "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
     "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729"
   },
+  "unstop:1875904": {
+    "end": "2027-01-03T00:00:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904"
+  },
+  "unstop:1875971": {
+    "end": "2027-01-03T00:00:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971"
+  },
   "unstop:1876152": {
     "end": "2027-01-11T21:00:00+05:30",
     "first_seen": "2026-12-21T16:00:51+00:00",
@@ -4203,6 +4219,22 @@
     "start": null,
     "title": "आRAMBH",
     "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113"
+  },
+  "unstop:1877348": {
+    "end": "2027-01-04T00:00:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization)",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348"
+  },
+  "unstop:1877356": {
+    "end": "2027-01-04T00:00:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization)",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356"
   },
   "unstop:1878358": {
     "end": "2027-01-21T00:00:00+05:30",
@@ -4315,5 +4347,53 @@
     "start": null,
     "title": "VERTEX INNOVATE 2027",
     "url": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204"
+  },
+  "unstop:1883068": {
+    "end": "2027-01-06T00:00:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "INVERTIX'27",
+    "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068"
+  },
+  "unstop:1883172": {
+    "end": "2026-12-30T09:35:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DV Python Debugging Test",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172"
+  },
+  "unstop:1883713": {
+    "end": "2027-01-24T23:59:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DataQuest 2027",
+    "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713"
+  },
+  "unstop:1883942": {
+    "end": "2027-01-21T00:00:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Coding Cascade",
+    "url": "https://unstop.com/hackathons/coding-cascade-lnm-institute-of-information-technology-lnmiit-jaipur-1883942"
+  },
+  "unstop:1883946": {
+    "end": "2027-01-21T00:00:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Alice, Bob, Go!",
+    "url": "https://unstop.com/hackathons/alice-bob-go-lnm-institute-of-information-technology-lnmiit-jaipur-1883946"
+  },
+  "unstop:1883952": {
+    "end": "2027-01-21T00:00:00+05:30",
+    "first_seen": "2026-12-23T14:14:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "LNMHacks 9.0: CTF 4.O",
+    "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952"
   }
 }
