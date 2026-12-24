@@ -4123,6 +4123,14 @@
     "title": "DSA CHALLENGE 2026",
     "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325"
   },
+  "unstop:1874525": {
+    "end": "2027-01-08T10:52:00+05:30",
+    "first_seen": "2026-12-24T06:37:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Beyond Tomorrow Summit Chapter 2",
+    "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525"
+  },
   "unstop:1874736": {
     "end": "2027-02-01T10:02:13+05:30",
     "first_seen": "2026-12-20T12:47:05+00:00",
@@ -4364,6 +4372,14 @@
     "title": "UNBound 1.0: 24-Hour Hackathon",
     "url": "https://unstop.com/hackathons/unbound-10-24-hour-hackathon-vit-bhopal-university-vit-bhopal-1882095"
   },
+  "unstop:1882169": {
+    "end": "2027-01-05T00:00:00+05:30",
+    "first_seen": "2026-12-24T06:37:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Agentic AI Hackathon | Ignisia27: MIT-WPU International Tech Fest",
+    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169"
+  },
   "unstop:1882172": {
     "end": "2027-01-05T00:00:00+05:30",
     "first_seen": "2026-12-22T23:28:32+00:00",
@@ -4371,6 +4387,14 @@
     "start": null,
     "title": "Code Relay",
     "url": "https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172"
+  },
+  "unstop:1882198": {
+    "end": "2027-02-26T10:00:00+05:30",
+    "first_seen": "2026-12-24T06:37:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Algo15 – 24-Hour SDG Challenge (Software Edition)",
+    "url": "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198"
   },
   "unstop:1882204": {
     "end": "2027-01-07T18:00:00+05:30",
@@ -4451,5 +4475,13 @@
     "start": null,
     "title": "QuantAI Hackathon",
     "url": "https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813"
+  },
+  "unstop:1886805": {
+    "end": "2027-02-25T00:00:00+05:30",
+    "first_seen": "2026-12-24T06:37:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "MatruCare AI: 36-Hour National-Level Online Hackathon 2027",
+    "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805"
   }
 }
