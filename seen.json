@@ -584,6 +584,14 @@
     "title": "CODE RED 5.0",
     "url": "https://code-red-5-0-32464.devpost.com/"
   },
+  "devpost:code-red-5-0-designathon-32467": {
+    "end": "2027-01-24",
+    "first_seen": "2026-12-25T06:51:20+00:00",
+    "source": "devpost",
+    "start": "2027-01-23",
+    "title": "CODE RED 5.0 Designathon",
+    "url": "https://code-red-5-0-designathon-32467.devpost.com/"
+  },
   "devpost:codeathon-27": {
     "duplicate_of": "unstop:1800622",
     "end": "2027-01-06",
@@ -1132,6 +1140,14 @@
     "title": "Build with AI - PICO Space Program",
     "url": "https://pico-space-program.devpost.com/"
   },
+  "devpost:playzy-games-hackathon": {
+    "end": "2027-02-04",
+    "first_seen": "2026-12-25T06:51:20+00:00",
+    "source": "devpost",
+    "start": "2027-01-29",
+    "title": "Playzy Games Hackathon",
+    "url": "https://playzy-games-hackathon.devpost.com/"
+  },
   "devpost:promptwarsxsyntaxsquad": {
     "duplicate_of": "unstop:1818490",
     "end": "2026-12-09",
@@ -1349,6 +1365,14 @@
     "start": "2026-12-01",
     "title": "UrbanForge: Engineering Tomorrow's Cities",
     "url": "https://urbanforge.devpost.com/"
+  },
+  "devpost:ventureforge": {
+    "end": "2027-01-03",
+    "first_seen": "2026-12-25T06:51:20+00:00",
+    "source": "devpost",
+    "start": "2026-12-27",
+    "title": "VentureForge: Winter Break Startup Challenge",
+    "url": "https://ventureforge.devpost.com/"
   },
   "devpost:wics-hackathon": {
     "end": "2027-03-02",
@@ -3338,6 +3362,14 @@
     "title": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
     "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398"
   },
+  "unstop:1851454": {
+    "end": "2027-03-05T16:30:00+05:30",
+    "first_seen": "2026-12-25T06:51:20+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Technocrats Innovation Challenge 2k27",
+    "url": "https://unstop.com/hackathons/technocrats-innovation-challenge-2k27-technocrats-institute-of-technology-science-1851454"
+  },
   "unstop:1851976": {
     "end": "2026-12-12T00:20:29+05:30",
     "first_seen": "2026-12-10T03:31:30+00:00",
@@ -3827,6 +3859,14 @@
     "start": null,
     "title": "Shaastra FedEx Hackathon 2027",
     "url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058"
+  },
+  "unstop:1866332": {
+    "end": "2027-01-31T23:59:41+05:30",
+    "first_seen": "2026-12-25T06:51:20+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackOverflow 5.0",
+    "url": "https://unstop.com/hackathons/hackoverflow-50-pillai-hoc-college-of-engineering-technology-phcet-maharashtra-1866332"
   },
   "unstop:1866367": {
     "end": "2026-12-24T18:00:00+05:30",
@@ -4493,6 +4533,14 @@
     "title": "LNMHacks 9.0: CTF 4.O",
     "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952"
   },
+  "unstop:1884563": {
+    "end": "2027-02-19T22:00:00+05:30",
+    "first_seen": "2026-12-25T06:51:20+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Bit By Bit | Enyugma '27-IIIT Bhagalpur",
+    "url": "https://unstop.com/hackathons/bit-by-bit-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1884563"
+  },
   "unstop:1884677": {
     "end": "2027-01-21T00:00:00+05:30",
     "first_seen": "2026-12-23T23:25:49+00:00",
@@ -4533,6 +4581,14 @@
     "title": "MatruCare AI: 36-Hour National-Level Online Hackathon 2027",
     "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805"
   },
+  "unstop:1887116": {
+    "end": "2027-01-30T10:00:05+05:30",
+    "first_seen": "2026-12-25T06:51:20+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CodeOrCope Hackathon",
+    "url": "https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116"
+  },
   "unstop:1887398": {
     "end": "2027-01-29T16:30:00+05:30",
     "first_seen": "2026-12-24T19:09:29+00:00",
@@ -4572,5 +4628,13 @@
     "start": null,
     "title": "CTF – Capture The Flag",
     "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814"
+  },
+  "unstop:1888850": {
+    "end": "2027-01-10T00:00:00+05:30",
+    "first_seen": "2026-12-25T06:51:20+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CineSynth (🎬 AI Wizarding Film Challenge)",
+    "url": "https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850"
   }
 }
