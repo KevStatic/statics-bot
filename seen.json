@@ -1366,6 +1366,14 @@
     "title": "UrbanForge: Engineering Tomorrow's Cities",
     "url": "https://urbanforge.devpost.com/"
   },
+  "devpost:vaulthacks": {
+    "end": "2027-03-15",
+    "first_seen": "2026-12-25T18:56:22+00:00",
+    "source": "devpost",
+    "start": "2027-03-13",
+    "title": "VaultHacks",
+    "url": "https://vaulthacks.devpost.com/"
+  },
   "devpost:ventureforge": {
     "end": "2027-01-03",
     "first_seen": "2026-12-25T06:51:20+00:00",
@@ -4621,6 +4629,14 @@
     "title": "CHEM-HACK ’27",
     "url": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478"
   },
+  "unstop:1888781": {
+    "end": "2027-01-10T07:30:00+05:30",
+    "first_seen": "2026-12-25T18:56:22+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "BitHunt 5.0",
+    "url": "https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781"
+  },
   "unstop:1888814": {
     "end": "2027-01-10T00:00:00+05:30",
     "first_seen": "2026-12-24T19:09:29+00:00",
@@ -4636,5 +4652,29 @@
     "start": null,
     "title": "CineSynth (🎬 AI Wizarding Film Challenge)",
     "url": "https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850"
+  },
+  "unstop:1889657": {
+    "end": "2027-01-01T00:00:00+05:30",
+    "first_seen": "2026-12-25T18:56:22+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
+    "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657"
+  },
+  "unstop:1889873": {
+    "end": "2027-02-28T23:59:00+05:30",
+    "first_seen": "2026-12-25T18:56:22+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
+    "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873"
+  },
+  "unstop:1889876": {
+    "end": "2027-01-17T23:59:00+05:30",
+    "first_seen": "2026-12-25T18:56:22+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
+    "url": "https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876"
   }
 }
