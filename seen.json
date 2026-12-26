@@ -4373,6 +4373,14 @@
     "title": "OpenGrid 1.0",
     "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273"
   },
+  "unstop:1879484": {
+    "end": "2027-01-16T00:00:00+05:30",
+    "first_seen": "2026-12-26T22:18:59+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "QUESTCON CTF 27",
+    "url": "https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484"
+  },
   "unstop:1879955": {
     "end": "2027-01-20T00:00:00+05:30",
     "first_seen": "2026-12-24T19:09:29+00:00",
@@ -4436,6 +4444,14 @@
     "start": null,
     "title": "BuildAndBreak India National Hackathon",
     "url": "https://unstop.com/hackathons/buildandbreak-india-national-hackathon-buildx-1881636"
+  },
+  "unstop:1881640": {
+    "end": "2027-01-16T23:59:00+05:30",
+    "first_seen": "2026-12-26T22:18:59+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "BYTEBLITZ – INSTRONOVA 2K27",
+    "url": "https://unstop.com/hackathons/byteblitz-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881640"
   },
   "unstop:1882093": {
     "end": "2026-12-25T23:59:00+05:30",
@@ -4749,5 +4765,13 @@
     "start": null,
     "title": "My 2027: Make It Happen Night",
     "url": "https://unstop.com/hackathons/my-2027-make-it-happen-night-madhav-institute-of-technology-and-science-1892667"
+  },
+  "unstop:1892683": {
+    "end": "2027-01-10T00:00:00+05:30",
+    "first_seen": "2026-12-26T22:18:59+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cel,",
+    "url": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683"
   }
 }
