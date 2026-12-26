@@ -4485,6 +4485,14 @@
     "title": "VERTEX INNOVATE 2027",
     "url": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204"
   },
+  "unstop:1882531": {
+    "end": "2027-01-30T00:00:00+05:30",
+    "first_seen": "2026-12-26T17:48:33+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HACKWARTS: THE 24-HOUR HACKATHON",
+    "url": "https://unstop.com/hackathons/hackwarts-the-24-hour-hackathon-inderprastha-engineering-college-ghaziabad-1882531"
+  },
   "unstop:1883068": {
     "end": "2027-01-06T00:00:00+05:30",
     "first_seen": "2026-12-23T14:14:48+00:00",
@@ -4605,6 +4613,14 @@
     "title": "VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus",
     "url": "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398"
   },
+  "unstop:1887611": {
+    "end": "2027-01-01T13:00:00+05:30",
+    "first_seen": "2026-12-26T17:48:33+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hack The New Year 2027",
+    "url": "https://unstop.com/hackathons/hack-the-new-year-2027-lgtm-1887611"
+  },
   "unstop:1888216": {
     "end": "2027-01-20T11:59:00+05:30",
     "first_seen": "2026-12-24T19:09:29+00:00",
@@ -4676,5 +4692,62 @@
     "start": null,
     "title": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
     "url": "https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876"
+  },
+  "unstop:1889920": {
+    "end": "2027-02-06T16:00:05+05:30",
+    "first_seen": "2026-12-26T17:48:33+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Craft N Code Gujarat",
+    "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920"
+  },
+  "unstop:1891199": {
+    "end": "2027-02-28T23:59:00+05:30",
+    "first_seen": "2026-12-26T17:48:33+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Bengaluru Hacks 2027",
+    "url": "https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199"
+  },
+  "unstop:1891302": {
+    "end": "2027-02-05T12:00:00+05:30",
+    "first_seen": "2026-12-26T17:48:33+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Zenithon 2.0 – Zenith of Hacks Burst of Ideas",
+    "url": "https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302"
+  },
+  "unstop:1892385": {
+    "end": "2027-01-30T00:00:00+05:30",
+    "first_seen": "2026-12-26T17:48:33+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CodeQuest",
+    "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385"
+  },
+  "unstop:1892403": {
+    "duplicate_of": "devfolio:flat-hack",
+    "end": "2027-01-10T12:00:00+05:30",
+    "first_seen": "2026-12-26T17:48:33+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Flat Hack 605",
+    "url": "https://unstop.com/hackathons/flat-hack-605-ceptra-labs-1892403"
+  },
+  "unstop:1892665": {
+    "end": "2027-01-27T00:00:00+05:30",
+    "first_seen": "2026-12-26T17:48:33+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Capture The Flag",
+    "url": "https://unstop.com/hackathons/capture-the-flag-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1892665"
+  },
+  "unstop:1892667": {
+    "end": "2026-12-27T15:07:52+05:30",
+    "first_seen": "2026-12-26T17:48:33+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "My 2027: Make It Happen Night",
+    "url": "https://unstop.com/hackathons/my-2027-make-it-happen-night-madhav-institute-of-technology-and-science-1892667"
   }
 }
