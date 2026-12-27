@@ -4342,6 +4342,14 @@
     "title": "Build a Bot 4.0",
     "url": "https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443"
   },
+  "unstop:1877801": {
+    "end": "2027-01-30T23:59:00+05:30",
+    "first_seen": "2026-12-27T13:51:27+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Singularity 2.0",
+    "url": "https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801"
+  },
   "unstop:1877958": {
     "end": "2027-02-17T23:59:00+05:30",
     "first_seen": "2026-12-23T23:25:49+00:00",
@@ -4349,6 +4357,22 @@
     "start": null,
     "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
     "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958"
+  },
+  "unstop:1877961": {
+    "end": "2027-01-30T23:59:00+05:30",
+    "first_seen": "2026-12-27T13:51:27+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Electroverse",
+    "url": "https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961"
+  },
+  "unstop:1877977": {
+    "end": "2027-01-12T23:59:00+05:30",
+    "first_seen": "2026-12-27T13:51:27+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Starquest",
+    "url": "https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977"
   },
   "unstop:1878358": {
     "end": "2027-01-21T00:00:00+05:30",
@@ -4454,6 +4478,14 @@
     "title": "XYRON FLAGFALL 2027",
     "url": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178"
   },
+  "unstop:1881319": {
+    "end": "2027-02-19T16:00:00+05:30",
+    "first_seen": "2026-12-27T13:51:27+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DRONICS - Drone Hackathon",
+    "url": "https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319"
+  },
   "unstop:1881636": {
     "end": "2027-01-30T10:01:24+05:30",
     "first_seen": "2026-12-22T14:30:25+00:00",
@@ -4469,6 +4501,14 @@
     "start": null,
     "title": "BYTEBLITZ – INSTRONOVA 2K27",
     "url": "https://unstop.com/hackathons/byteblitz-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881640"
+  },
+  "unstop:1881869": {
+    "end": "2027-01-11T23:59:00+05:30",
+    "first_seen": "2026-12-27T13:51:27+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DevHack 8.0",
+    "url": "https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869"
   },
   "unstop:1882093": {
     "end": "2026-12-25T23:59:00+05:30",
@@ -4734,6 +4774,14 @@
     "title": "Craft N Code Gujarat",
     "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920"
   },
+  "unstop:1890458": {
+    "end": "2027-01-21T13:00:00+05:30",
+    "first_seen": "2026-12-27T13:51:27+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Easwari AAKAM Hackfest '27",
+    "url": "https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458"
+  },
   "unstop:1891199": {
     "end": "2027-02-28T23:59:00+05:30",
     "first_seen": "2026-12-26T17:48:33+00:00",
@@ -4798,5 +4846,21 @@
     "start": null,
     "title": "DevSprint India Hackathon",
     "url": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905"
+  },
+  "unstop:1894842": {
+    "end": "2027-01-06T18:00:00+05:30",
+    "first_seen": "2026-12-27T13:51:27+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "MechNova: New Year Edition",
+    "url": "https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842"
+  },
+  "unstop:1895289": {
+    "end": "2027-03-16T00:00:00+05:30",
+    "first_seen": "2026-12-27T13:51:27+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge",
+    "url": "https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289"
   }
 }
