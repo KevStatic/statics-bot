@@ -1334,6 +1334,15 @@
     "title": "Twilio Voice AI Hackathon",
     "url": "https://twilio.devpost.com/"
   },
+  "devpost:uec-buildfest": {
+    "duplicate_of": "unstop:1857225",
+    "end": "2027-01-03",
+    "first_seen": "2026-12-27T06:22:34+00:00",
+    "source": "devpost",
+    "start": "2026-12-27",
+    "title": "UEC BuildFest",
+    "url": "https://uec-buildfest.devpost.com/"
+  },
   "devpost:ugreenhackathon": {
     "end": "2026-12-16",
     "first_seen": "2026-12-08T18:58:07+00:00",
@@ -4325,6 +4334,14 @@
     "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization)",
     "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356"
   },
+  "unstop:1877443": {
+    "end": "2027-01-30T08:00:00+05:30",
+    "first_seen": "2026-12-27T06:22:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Build a Bot 4.0",
+    "url": "https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443"
+  },
   "unstop:1877958": {
     "end": "2027-02-17T23:59:00+05:30",
     "first_seen": "2026-12-23T23:25:49+00:00",
@@ -4773,5 +4790,13 @@
     "start": null,
     "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cel,",
     "url": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683"
+  },
+  "unstop:1893905": {
+    "end": "2027-02-07T00:00:00+05:30",
+    "first_seen": "2026-12-27T06:22:34+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DevSprint India Hackathon",
+    "url": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905"
   }
 }
