@@ -3869,6 +3869,14 @@
     "title": "XGEN AI",
     "url": "https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683"
   },
+  "unstop:1865987": {
+    "end": "2027-01-19T09:16:00+05:30",
+    "first_seen": "2026-12-27T22:36:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "GIT.COMMIT.PUSH HACKATHON",
+    "url": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987"
+  },
   "unstop:1866058": {
     "end": "2027-01-06T00:01:00+05:30",
     "first_seen": "2026-12-16T08:47:06+00:00",
@@ -4366,6 +4374,14 @@
     "title": "Electroverse",
     "url": "https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961"
   },
+  "unstop:1877963": {
+    "end": "2027-01-30T22:01:00+05:30",
+    "first_seen": "2026-12-27T22:36:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Aurora 3.0",
+    "url": "https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963"
+  },
   "unstop:1877977": {
     "end": "2027-01-12T23:59:00+05:30",
     "first_seen": "2026-12-27T13:51:27+00:00",
@@ -4862,5 +4878,13 @@
     "start": null,
     "title": "SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge",
     "url": "https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289"
+  },
+  "unstop:1896163": {
+    "end": "2027-01-20T00:00:00+05:30",
+    "first_seen": "2026-12-27T22:36:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Execute Hackathon",
+    "url": "https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163"
   }
 }
