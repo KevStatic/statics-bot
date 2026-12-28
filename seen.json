@@ -2154,6 +2154,14 @@
     "title": "OrbitX - Premier Hackathon by Cosmos: The Science Club",
     "url": "https://unstop.com/hackathons/orbitx-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipur-1801235"
   },
+  "unstop:1801661": {
+    "end": "2027-01-13T16:01:06+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "SynapseForge 2026: Autonomous AI & Code Sprint",
+    "url": "https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661"
+  },
   "unstop:1802089": {
     "end": "2027-03-06T15:00:00+05:30",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -3043,6 +3051,14 @@
     "start": null,
     "title": "The Frontier",
     "url": "https://unstop.com/hackathons/the-frontier-frontend-arena-1842146"
+  },
+  "unstop:1842258": {
+    "end": "2027-02-01T20:30:00+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Speed Demon II: Golden Gate Grand Prix",
+    "url": "https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258"
   },
   "unstop:1842576": {
     "end": "2027-01-21T18:00:00+05:30",
@@ -4663,6 +4679,14 @@
     "title": "DataQuest 2027",
     "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713"
   },
+  "unstop:1883760": {
+    "end": "2027-01-16T19:00:00+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "The Flutter Protocol",
+    "url": "https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760"
+  },
   "unstop:1883942": {
     "end": "2027-01-21T00:00:00+05:30",
     "first_seen": "2026-12-23T14:14:48+00:00",
@@ -4871,6 +4895,14 @@
     "title": "Zenithon 2.0 – Zenith of Hacks Burst of Ideas",
     "url": "https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302"
   },
+  "unstop:1891373": {
+    "end": "2027-01-20T11:59:00+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Synapverse Hackathon – 2nd Global AI Summit 2027",
+    "url": "https://unstop.com/hackathons/synapverse-hackathon-2nd-global-ai-summit-2027-gla-university-greater-noida-uttar-pradesh-1891373"
+  },
   "unstop:1892385": {
     "end": "2027-01-30T00:00:00+05:30",
     "first_seen": "2026-12-26T17:48:33+00:00",
@@ -4944,6 +4976,14 @@
     "title": "Execute Hackathon",
     "url": "https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163"
   },
+  "unstop:1896177": {
+    "end": "2027-01-12T00:00:00+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Ideathon",
+    "url": "https://unstop.com/hackathons/ideathon-skill-learners-1896177"
+  },
   "unstop:1896967": {
     "end": "2027-01-14T00:00:00+05:30",
     "first_seen": "2026-12-28T07:16:53+00:00",
@@ -4975,5 +5015,45 @@
     "start": null,
     "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
     "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033"
+  },
+  "unstop:1897053": {
+    "end": "2027-01-14T00:00:00+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053"
+  },
+  "unstop:1897608": {
+    "end": "2027-01-09T00:00:00+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Punehacks",
+    "url": "https://unstop.com/hackathons/punehacks-dr-d-y-patil-technical-campus-1897608"
+  },
+  "unstop:1897756": {
+    "end": "2027-04-10T23:59:00+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Espresso - 100 Day DSA Challenge",
+    "url": "https://unstop.com/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756"
+  },
+  "unstop:1899191": {
+    "end": "2027-01-15T12:00:00+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hack Your Path 8.0",
+    "url": "https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191"
+  },
+  "unstop:1899726": {
+    "end": "2027-01-20T23:50:00+05:30",
+    "first_seen": "2026-12-28T22:53:48+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Ignition: online project competition, January 2027",
+    "url": "https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726"
   }
 }
