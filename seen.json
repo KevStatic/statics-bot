@@ -7,6 +7,14 @@
     "title": "Astrathon",
     "url": "https://astrathon.devfolio.co/"
   },
+  "devfolio:binary-v3": {
+    "end": "2027-03-14T10:30:00+00:00",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "devfolio",
+    "start": "2027-03-13T02:30:00+00:00",
+    "title": "Binary v3",
+    "url": "https://binary-v3.devfolio.co/"
+  },
   "devfolio:chain-forge": {
     "end": "2026-12-19T14:30:00+00:00",
     "first_seen": "2026-12-19T12:40:59+00:00",
@@ -38,6 +46,22 @@
     "start": "2026-12-10T06:30:00+00:00",
     "title": "CTF CICADA 2026",
     "url": "https://ctf-cicada26.devfolio.co/"
+  },
+  "devfolio:curex-2k27": {
+    "end": "2027-03-27T15:30:00+00:00",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "devfolio",
+    "start": "2027-03-25T04:30:00+00:00",
+    "title": "CUREX 2K27  National-Level Hackathon",
+    "url": "https://curex-2k27.devfolio.co/"
+  },
+  "devfolio:day-zero27": {
+    "end": "2027-03-07T05:30:00+00:00",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "devfolio",
+    "start": "2027-03-06T05:30:00+00:00",
+    "title": "DAY ZERO 2027",
+    "url": "https://day-zero27.devfolio.co/"
   },
   "devfolio:devnexus-3": {
     "end": "2027-01-24T11:30:00+00:00",
@@ -223,6 +247,14 @@
     "title": "haxfinity",
     "url": "https://haxfinity.devfolio.co/"
   },
+  "devfolio:incursion-of-coders-hackathon-hour": {
+    "end": "2027-01-04T10:30:00+00:00",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "devfolio",
+    "start": "2027-01-04T02:30:00+00:00",
+    "title": "Incursion of Coders -Hackathon (8 Hour)",
+    "url": "https://incursion-of-coders-hackathon-hour.devfolio.co/"
+  },
   "devfolio:innerve-11": {
     "end": "2027-01-30T04:30:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -279,6 +311,14 @@
     "title": "promptwaves",
     "url": "https://promptwaves.devfolio.co/"
   },
+  "devfolio:reckon8": {
+    "end": "2027-02-28T06:30:00+00:00",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "devfolio",
+    "start": "2027-02-27T03:30:00+00:00",
+    "title": "RECKON 8.0",
+    "url": "https://reckon8.devfolio.co/"
+  },
   "devfolio:skyvex": {
     "end": "2027-01-09T18:30:00+00:00",
     "first_seen": "2026-12-17T22:24:28+00:00",
@@ -334,6 +374,15 @@
     "start": "2027-03-28T18:30:00+00:00",
     "title": "Touch Some Grass",
     "url": "https://touch-some-grass.devfolio.co/"
+  },
+  "devfolio:uec-buildfest": {
+    "duplicate_of": "unstop:1857225",
+    "end": "2027-01-03T18:29:00+00:00",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "devfolio",
+    "start": "2026-12-24T18:30:00+00:00",
+    "title": "UEC BuildFest Hackathon 2027",
+    "url": "https://uec-buildfest.devfolio.co/"
   },
   "devfolio:woc6": {
     "end": "2027-01-19T18:30:00+00:00",
@@ -478,6 +527,14 @@
     "start": "2026-12-05",
     "title": "BioDiscovery: Exploring the Science of Life",
     "url": "https://biodiscovery.devpost.com/"
+  },
+  "devpost:brewhacks-2027": {
+    "end": "2027-01-23",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "devpost",
+    "start": "2027-01-23",
+    "title": "BrewHacks 2027",
+    "url": "https://brewhacks-2027.devpost.com/"
   },
   "devpost:brewing-codes-4-0": {
     "end": "2028-03-27",
@@ -4886,5 +4943,37 @@
     "start": null,
     "title": "Execute Hackathon",
     "url": "https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163"
+  },
+  "unstop:1896967": {
+    "end": "2027-01-14T00:00:00+05:30",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967"
+  },
+  "unstop:1897001": {
+    "end": "2027-01-14T00:00:00+05:30",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001"
+  },
+  "unstop:1897019": {
+    "end": "2027-01-14T00:00:00+05:30",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HealthTech 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019"
+  },
+  "unstop:1897033": {
+    "end": "2027-01-14T00:00:00+05:30",
+    "first_seen": "2026-12-28T07:16:53+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033"
   }
 }
