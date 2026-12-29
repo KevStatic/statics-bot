@@ -87,6 +87,14 @@
     "title": "doubleSlash 5.0",
     "url": "https://doubleslash5.devfolio.co/"
   },
+  "devfolio:duhacks6": {
+    "end": "2027-03-14T13:00:00+00:00",
+    "first_seen": "2026-12-29T07:36:28+00:00",
+    "source": "devfolio",
+    "start": "2027-03-13T03:30:00+00:00",
+    "title": "DUHacks 6.0",
+    "url": "https://duhacks6.devfolio.co/"
+  },
   "devfolio:eclipse": {
     "end": "2027-04-04T18:29:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -753,6 +761,14 @@
     "start": "2027-01-08",
     "title": "DeFy'27",
     "url": "https://defy-27.devpost.com/"
+  },
+  "devpost:devsprint": {
+    "end": "2027-02-27",
+    "first_seen": "2026-12-29T07:36:28+00:00",
+    "source": "devpost",
+    "start": "2027-02-07",
+    "title": "Devsprint",
+    "url": "https://devsprint.devpost.com/"
   },
   "devpost:devwoc": {
     "end": "2026-12-07",
@@ -3124,6 +3140,14 @@
     "title": "Build & Hired Sprint",
     "url": "https://unstop.com/hackathons/build-hired-sprint-workelate-1844651"
   },
+  "unstop:1844684": {
+    "end": "2027-05-31T12:05:41+05:30",
+    "first_seen": "2026-12-29T07:36:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CodeStorm",
+    "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684"
+  },
   "unstop:1844726": {
     "end": "2027-01-30T18:00:00+05:30",
     "first_seen": "2026-12-18T05:48:53+00:00",
@@ -5040,6 +5064,14 @@
     "title": "Espresso - 100 Day DSA Challenge",
     "url": "https://unstop.com/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756"
   },
+  "unstop:1898100": {
+    "end": "2027-02-07T23:59:00+05:30",
+    "first_seen": "2026-12-29T07:36:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HACKAXIOS 2K27",
+    "url": "https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100"
+  },
   "unstop:1899191": {
     "end": "2027-01-15T12:00:00+05:30",
     "first_seen": "2026-12-28T22:53:48+00:00",
@@ -5048,6 +5080,22 @@
     "title": "Hack Your Path 8.0",
     "url": "https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191"
   },
+  "unstop:1899284": {
+    "end": "2027-01-18T04:30:00+05:30",
+    "first_seen": "2026-12-29T07:36:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DEVWARS",
+    "url": "https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284"
+  },
+  "unstop:1899725": {
+    "end": "2026-12-30T20:00:00+05:30",
+    "first_seen": "2026-12-29T07:36:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Code Club Online Assessment (FY)",
+    "url": "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725"
+  },
   "unstop:1899726": {
     "end": "2027-01-20T23:50:00+05:30",
     "first_seen": "2026-12-28T22:53:48+00:00",
@@ -5055,5 +5103,13 @@
     "start": null,
     "title": "Ignition: online project competition, January 2027",
     "url": "https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726"
+  },
+  "unstop:1901019": {
+    "end": "2027-01-12T00:00:00+05:30",
+    "first_seen": "2026-12-29T07:36:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Sudo Code",
+    "url": "https://unstop.com/hackathons/sudo-code-anil-neerukonda-institute-of-technology-and-sciences-1901019"
   }
 }
