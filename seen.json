@@ -528,6 +528,14 @@
     "title": "AWS MSP AI Hackathon",
     "url": "https://aws-agentic-msp.devpost.com/"
   },
+  "devpost:beyondtomorrow-summit": {
+    "end": "2027-01-03",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "devpost",
+    "start": "2026-12-29",
+    "title": "BeyondTomorrow Summit",
+    "url": "https://beyondtomorrow-summit.devpost.com/"
+  },
   "devpost:biodiscovery": {
     "end": "2026-12-26",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -4406,6 +4414,14 @@
     "title": "DOOMVERSE Hackathon 2026",
     "url": "https://unstop.com/hackathons/doomverse-hackathon-2026-invoqe-1876152"
   },
+  "unstop:1876231": {
+    "end": "2027-01-15T00:00:00+05:30",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ARONEX 1.0 – 24 Hours National Level Hackathon",
+    "url": "https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231"
+  },
   "unstop:1876816": {
     "duplicate_of": "devfolio:hackcelerate27",
     "end": "2027-01-30T10:00:00+05:30",
@@ -5080,6 +5096,14 @@
     "title": "Hack Your Path 8.0",
     "url": "https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191"
   },
+  "unstop:1899209": {
+    "end": "2027-01-15T00:00:00+05:30",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackSync 2027 -24 hour hackathon",
+    "url": "https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209"
+  },
   "unstop:1899284": {
     "end": "2027-01-18T04:30:00+05:30",
     "first_seen": "2026-12-29T07:36:28+00:00",
@@ -5111,5 +5135,61 @@
     "start": null,
     "title": "Sudo Code",
     "url": "https://unstop.com/hackathons/sudo-code-anil-neerukonda-institute-of-technology-and-sciences-1901019"
+  },
+  "unstop:1901496": {
+    "end": "2027-04-10T00:00:00+05:30",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CyberSecurity Innovation Challenge 2.0",
+    "url": "https://unstop.com/hackathons/cybersecurity-innovation-challenge-20-cyber-security-innovation-challenge-20-pimpri-chinchwad-college-of-engi-1901496"
+  },
+  "unstop:1901533": {
+    "end": "2027-01-03T23:59:43+05:30",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Build with AI Hackahton",
+    "url": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533"
+  },
+  "unstop:1901536": {
+    "end": "2026-12-30T20:00:00+05:30",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Code Club Online Assessment (SY and TY)",
+    "url": "https://unstop.com/hackathons/code-club-online-assessment-sy-and-ty-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1901536"
+  },
+  "unstop:1901539": {
+    "end": "2027-01-03T23:59:50+05:30",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Prompt to Prototype Hackathon",
+    "url": "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539"
+  },
+  "unstop:1902420": {
+    "end": "2027-01-13T18:44:00+05:30",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Skillinf Open Challenge 2027",
+    "url": "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420"
+  },
+  "unstop:1902873": {
+    "end": "2027-01-12T00:00:00+05:30",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Grand Hackathon – Technovation 2027",
+    "url": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873"
+  },
+  "unstop:1903120": {
+    "end": "2027-01-08T00:00:00+05:30",
+    "first_seen": "2026-12-29T20:21:58+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "TECHNOVATION 2027 - Bug Hunt & Code Auditor",
+    "url": "https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120"
   }
 }
