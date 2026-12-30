@@ -1085,6 +1085,14 @@
     "title": "MACHINE AGE",
     "url": "https://machineage.devpost.com/"
   },
+  "devpost:marina-stem-winter-2027": {
+    "end": "2027-03-20",
+    "first_seen": "2026-12-30T19:51:11+00:00",
+    "source": "devpost",
+    "start": "2027-01-01",
+    "title": "Marina Winter STEM Challenge 2027",
+    "url": "https://marina-stem-winter-2027.devpost.com/"
+  },
   "devpost:medx-hacks": {
     "end": "2027-06-17",
     "first_seen": "2026-12-21T06:08:26+00:00",
@@ -4710,6 +4718,14 @@
     "start": null,
     "title": "HACKWARTS: THE 24-HOUR HACKATHON",
     "url": "https://unstop.com/hackathons/hackwarts-the-24-hour-hackathon-inderprastha-engineering-college-ghaziabad-1882531"
+  },
+  "unstop:1882664": {
+    "end": "2027-01-09T01:28:00+05:30",
+    "first_seen": "2026-12-30T19:51:11+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "AndroForge '27",
+    "url": "https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664"
   },
   "unstop:1883068": {
     "end": "2027-01-06T00:00:00+05:30",
