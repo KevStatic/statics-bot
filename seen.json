@@ -1254,6 +1254,14 @@
     "title": "QTigerTraceX",
     "url": "https://qtigertracex.devpost.com/"
   },
+  "devpost:quanthacks": {
+    "end": "2027-02-10",
+    "first_seen": "2026-12-30T07:04:39+00:00",
+    "source": "devpost",
+    "start": "2027-01-10",
+    "title": "QuantHacks",
+    "url": "https://quanthacks.devpost.com/"
+  },
   "devpost:redditgameofday2026": {
     "end": "2026-12-08",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -4398,6 +4406,14 @@
     "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
     "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904"
   },
+  "unstop:1875905": {
+    "end": "2027-01-24T00:00:00+05:30",
+    "first_seen": "2026-12-30T07:04:39+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DataVerse 2.0",
+    "url": "https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905"
+  },
   "unstop:1875971": {
     "end": "2027-01-03T00:00:00+05:30",
     "first_seen": "2026-12-23T14:14:48+00:00",
@@ -5175,6 +5191,22 @@
     "start": null,
     "title": "Skillinf Open Challenge 2027",
     "url": "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420"
+  },
+  "unstop:1902457": {
+    "end": "2027-02-27T23:59:00+05:30",
+    "first_seen": "2026-12-30T07:04:39+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Codeft 7.0",
+    "url": "https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457"
+  },
+  "unstop:1902670": {
+    "end": "2027-01-31T19:55:00+05:30",
+    "first_seen": "2026-12-30T07:04:39+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hackers Inside",
+    "url": "https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670"
   },
   "unstop:1902873": {
     "end": "2027-01-12T00:00:00+05:30",
