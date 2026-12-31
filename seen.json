@@ -1294,6 +1294,14 @@
     "title": "Ryze Hacks 2026",
     "url": "https://ryzehacks.devpost.com/"
   },
+  "devpost:ryzehacks-27": {
+    "end": "2027-07-21",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "devpost",
+    "start": "2027-06-30",
+    "title": "Ryze Hacks 2027",
+    "url": "https://ryzehacks-27.devpost.com/"
+  },
   "devpost:safespace-hacks": {
     "end": "2026-12-09",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -1422,6 +1430,14 @@
     "start": "2026-11-15",
     "title": "Teens in AI Global Challenge 2027",
     "url": "https://teens-in-ai.devpost.com/"
+  },
+  "devpost:thanksgiving-code": {
+    "end": "2027-01-07",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "devpost",
+    "start": "2027-01-01",
+    "title": "New years goal hackothon",
+    "url": "https://thanksgiving-code.devpost.com/"
   },
   "devpost:twilio": {
     "end": "2027-01-25",
@@ -4983,6 +4999,14 @@
     "title": "CodeQuest",
     "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385"
   },
+  "unstop:1892393": {
+    "end": "2027-01-20T00:00:00+05:30",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ANVAY : IGNITE THE IMPOSSIBLE",
+    "url": "https://unstop.com/hackathons/anvay-ignite-the-impossible-pimpri-chinchwad-college-of-engineering-research-pccoe-r-pimpri-chinchwad-pune-1892393"
+  },
   "unstop:1892403": {
     "duplicate_of": "devfolio:flat-hack",
     "end": "2027-01-10T12:00:00+05:30",
@@ -5023,6 +5047,14 @@
     "start": null,
     "title": "DevSprint India Hackathon",
     "url": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905"
+  },
+  "unstop:1894840": {
+    "end": "2027-01-26T00:00:00+05:30",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "OBSCURA_27",
+    "url": "https://unstop.com/hackathons/obscura-27-the-astro-club-1894840"
   },
   "unstop:1894842": {
     "end": "2027-01-06T18:00:00+05:30",
@@ -5239,5 +5271,54 @@
     "start": null,
     "title": "TECHNOVATION 2027 - Bug Hunt & Code Auditor",
     "url": "https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120"
+  },
+  "unstop:1903973": {
+    "end": "2027-01-04T23:59:00+05:30",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Bharat Edge Builders 2027",
+    "url": "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973"
+  },
+  "unstop:1905076": {
+    "end": "2027-01-13T00:00:00+05:30",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Zenith",
+    "url": "https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076"
+  },
+  "unstop:1905740": {
+    "duplicate_of": "devfolio:incursion-of-coders-hackathon-hour",
+    "end": "2027-01-06T00:00:00+05:30",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Incursion of Coders — 8-Hour Build Hackathon",
+    "url": "https://unstop.com/hackathons/incursion-of-coders-8-hour-build-hackathon-vikram-university-ujjain-1905740"
+  },
+  "unstop:1906319": {
+    "end": "2027-01-31T16:00:00+05:30",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Parallax - Quantitative Trading Challenge",
+    "url": "https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319"
+  },
+  "unstop:1906593": {
+    "end": "2027-01-07T00:00:00+05:30",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Project Expo",
+    "url": "https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593"
+  },
+  "unstop:1906626": {
+    "end": "2027-01-07T00:00:00+05:30",
+    "first_seen": "2026-12-31T07:08:46+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Robotic Innovation Challenge",
+    "url": "https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626"
   }
 }
