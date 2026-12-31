@@ -1382,6 +1382,14 @@
     "title": "SunnyHacks Jan 2027",
     "url": "https://sunnyhacks-jan-2027.devpost.com/"
   },
+  "devpost:swifthacks": {
+    "end": "2027-02-07",
+    "first_seen": "2026-12-31T20:07:42+00:00",
+    "source": "devpost",
+    "start": "2027-01-15",
+    "title": "Swift Hacks",
+    "url": "https://swifthacks.devpost.com/"
+  },
   "devpost:syntax-hacks-2026": {
     "end": "2027-01-17",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -3886,6 +3894,14 @@
     "title": "Innov-AI-thon",
     "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730"
   },
+  "unstop:1862324": {
+    "end": "2027-01-02T00:00:00+05:30",
+    "first_seen": "2026-12-31T20:07:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Turbo Horizon 1.0",
+    "url": "https://unstop.com/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324"
+  },
   "unstop:1862660": {
     "end": "2026-12-24T09:30:01+05:30",
     "first_seen": "2026-12-18T13:14:42+00:00",
@@ -4615,6 +4631,14 @@
     "title": "kode kurio",
     "url": "https://unstop.com/hackathons/kode-kurio-anil-neerukonda-institute-of-technology-and-sciences-1880128"
   },
+  "unstop:1880576": {
+    "end": "2027-03-25T12:00:00+05:30",
+    "first_seen": "2026-12-31T20:07:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "ASTRAVA v2",
+    "url": "https://unstop.com/hackathons/astrava-v2-dr-ambedkar-institute-of-technology-dr-ait-bangalore-1880576"
+  },
   "unstop:1880853": {
     "end": "2027-01-03T18:00:00+05:30",
     "first_seen": "2026-12-22T14:30:25+00:00",
@@ -4927,6 +4951,14 @@
     "title": "CineSynth (🎬 AI Wizarding Film Challenge)",
     "url": "https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850"
   },
+  "unstop:1888883": {
+    "end": "2027-01-20T00:00:00+05:30",
+    "first_seen": "2026-12-31T20:07:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Hackathon-AI for Business Reinvention",
+    "url": "https://unstop.com/hackathons/hackathon-ai-for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883"
+  },
   "unstop:1889657": {
     "end": "2027-01-01T00:00:00+05:30",
     "first_seen": "2026-12-25T18:56:22+00:00",
@@ -5176,6 +5208,14 @@
     "title": "DEVWARS",
     "url": "https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284"
   },
+  "unstop:1899652": {
+    "end": "2027-01-26T21:59:00+05:30",
+    "first_seen": "2026-12-31T20:07:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Build for Viksit Bharat",
+    "url": "https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652"
+  },
   "unstop:1899725": {
     "end": "2026-12-30T20:00:00+05:30",
     "first_seen": "2026-12-29T07:36:28+00:00",
@@ -5288,6 +5328,15 @@
     "title": "Zenith",
     "url": "https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076"
   },
+  "unstop:1905339": {
+    "duplicate_of": "devfolio:hackcelerate27",
+    "end": "2027-02-03T16:00:00+05:30",
+    "first_seen": "2026-12-31T20:07:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HackXelerate ’27 – National Level 24-Hour Hackathon",
+    "url": "https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339"
+  },
   "unstop:1905740": {
     "duplicate_of": "devfolio:incursion-of-coders-hackathon-hour",
     "end": "2027-01-06T00:00:00+05:30",
@@ -5296,6 +5345,14 @@
     "start": null,
     "title": "Incursion of Coders — 8-Hour Build Hackathon",
     "url": "https://unstop.com/hackathons/incursion-of-coders-8-hour-build-hackathon-vikram-university-ujjain-1905740"
+  },
+  "unstop:1905771": {
+    "end": "2027-02-12T23:59:00+05:30",
+    "first_seen": "2026-12-31T20:07:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "AdaptBuildX",
+    "url": "https://unstop.com/hackathons/adaptbuildx-campus-code-1905771"
   },
   "unstop:1906319": {
     "end": "2027-01-31T16:00:00+05:30",
@@ -5320,5 +5377,21 @@
     "start": null,
     "title": "Robotic Innovation Challenge",
     "url": "https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626"
+  },
+  "unstop:1906840": {
+    "end": "2027-01-05T23:59:00+05:30",
+    "first_seen": "2026-12-31T20:07:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HACKATHON- BEYOND AI VERSE",
+    "url": "https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840"
+  },
+  "unstop:1907549": {
+    "end": "2027-01-10T23:59:00+05:30",
+    "first_seen": "2026-12-31T20:07:42+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Vibe Coding Hackathon 2027",
+    "url": "https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549"
   }
 }
