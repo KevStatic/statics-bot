@@ -5312,6 +5312,14 @@
     "title": "TECHNOVATION 2027 - Bug Hunt & Code Auditor",
     "url": "https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120"
   },
+  "unstop:1903124": {
+    "end": "2027-01-24T15:00:29+05:30",
+    "first_seen": "2027-01-01T07:30:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "InnovateNSUT'27",
+    "url": "https://unstop.com/hackathons/innovatensut27-avinya27-netaji-subhas-university-of-technology-nsut-delhi-1903124"
+  },
   "unstop:1903973": {
     "end": "2027-01-04T23:59:00+05:30",
     "first_seen": "2026-12-31T07:08:46+00:00",
@@ -5362,6 +5370,14 @@
     "title": "Parallax - Quantitative Trading Challenge",
     "url": "https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319"
   },
+  "unstop:1906321": {
+    "end": "2027-02-27T18:00:00+05:30",
+    "first_seen": "2027-01-01T07:30:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Navonmesh 27",
+    "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321"
+  },
   "unstop:1906593": {
     "end": "2027-01-07T00:00:00+05:30",
     "first_seen": "2026-12-31T07:08:46+00:00",
@@ -5386,6 +5402,14 @@
     "title": "HACKATHON- BEYOND AI VERSE",
     "url": "https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840"
   },
+  "unstop:1907017": {
+    "end": "2027-01-28T23:59:00+05:30",
+    "first_seen": "2027-01-01T07:30:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "QuillCTF January 2027",
+    "url": "https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017"
+  },
   "unstop:1907549": {
     "end": "2027-01-10T23:59:00+05:30",
     "first_seen": "2026-12-31T20:07:42+00:00",
@@ -5393,5 +5417,13 @@
     "start": null,
     "title": "Vibe Coding Hackathon 2027",
     "url": "https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549"
+  },
+  "unstop:1908207": {
+    "end": "2027-01-14T00:00:00+05:30",
+    "first_seen": "2027-01-01T07:30:28+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
+    "url": "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207"
   }
 }
