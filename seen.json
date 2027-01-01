@@ -207,6 +207,14 @@
     "title": "HackNorth: Polar Edition",
     "url": "https://hacknorth.devfolio.co/"
   },
+  "devfolio:hacknwin-4": {
+    "end": "2027-03-28T16:15:00+00:00",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "devfolio",
+    "start": "2027-03-26T18:30:00+00:00",
+    "title": "Hack-n-Win 4.0",
+    "url": "https://hacknwin-4.devfolio.co/"
+  },
   "devfolio:hackodisha-6a": {
     "end": "2026-12-13T06:30:00+00:00",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -4583,6 +4591,14 @@
     "title": "Brand Rebrand 2026",
     "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816"
   },
+  "unstop:1878995": {
+    "end": "2027-03-07T22:00:00+05:30",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Neurathon 2027",
+    "url": "https://unstop.com/hackathons/neurathon-2027-national-institute-of-technology-nit-silchar-1878995"
+  },
   "unstop:1879265": {
     "end": "2026-12-31T00:00:00+05:30",
     "first_seen": "2026-12-22T00:57:43+00:00",
@@ -5104,6 +5120,14 @@
     "title": "SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge",
     "url": "https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289"
   },
+  "unstop:1895527": {
+    "end": "2027-01-20T23:59:00+05:30",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Tesseract-2027",
+    "url": "https://unstop.com/hackathons/tesseract-2027-parsec-70-iit-dharwad-1895527"
+  },
   "unstop:1896163": {
     "end": "2027-01-20T00:00:00+05:30",
     "first_seen": "2026-12-27T22:36:26+00:00",
@@ -5320,6 +5344,14 @@
     "title": "InnovateNSUT'27",
     "url": "https://unstop.com/hackathons/innovatensut27-avinya27-netaji-subhas-university-of-technology-nsut-delhi-1903124"
   },
+  "unstop:1903911": {
+    "end": "2027-03-21T23:59:00+05:30",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "Echelon 2.0 AIxCyberSecurity Hackathon",
+    "url": "https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911"
+  },
   "unstop:1903973": {
     "end": "2027-01-04T23:59:00+05:30",
     "first_seen": "2026-12-31T07:08:46+00:00",
@@ -5425,5 +5457,53 @@
     "start": null,
     "title": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
     "url": "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207"
+  },
+  "unstop:1909294": {
+    "end": "2027-01-12T23:59:00+05:30",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "HACK 60 | VEKTO ’27 × OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294"
+  },
+  "unstop:1909296": {
+    "end": "2027-01-12T23:59:00+05:30",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "BLIND 30 | VEKTO ’27 × OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/blind-30-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-at-1909296"
+  },
+  "unstop:1909297": {
+    "end": "2027-01-12T23:59:00+05:30",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "CLONE 5 | VEKTO ’27 × OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/clone-5-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909297"
+  },
+  "unstop:1909299": {
+    "end": "2027-01-12T23:59:00+05:30",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "PROMPT TO PIXEL | VEKTO ’27 × OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299"
+  },
+  "unstop:1909340": {
+    "end": "2027-01-31T14:54:00+05:30",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "National Space Hackathon 2027",
+    "url": "https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340"
+  },
+  "unstop:1909377": {
+    "end": "2027-01-19T00:00:00+05:30",
+    "first_seen": "2027-01-01T20:20:26+00:00",
+    "source": "unstop",
+    "start": null,
+    "title": "DAWN 2027",
+    "url": "https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377"
   }
 }
