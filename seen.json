@@ -762,6 +762,14 @@
     "title": "CSAIC Hack-AI-Thon",
     "url": "https://csaic-hackaithon.devpost.com/"
   },
+  "devpost:csc-kickstartathon": {
+    "end": "2027-02-01",
+    "first_seen": "2027-01-02T06:57:55+00:00",
+    "source": "devpost",
+    "start": "2027-01-02",
+    "title": "CSC Kickstartathon",
+    "url": "https://csc-kickstartathon.devpost.com/"
+  },
   "devpost:deckthepixels": {
     "end": "2026-12-07",
     "first_seen": "2026-12-06T20:53:02+00:00",
@@ -914,6 +922,14 @@
     "start": "2026-11-10",
     "title": "InnovateHER Hackathon: Girls Who Code",
     "url": "https://hackathon-girls-who-code.devpost.com/"
+  },
+  "devpost:hackeminds2027": {
+    "end": "2027-01-24",
+    "first_seen": "2027-01-02T06:57:55+00:00",
+    "source": "devpost",
+    "start": "2027-01-23",
+    "title": "HackEMinds 2027",
+    "url": "https://hackeminds2027.devpost.com/"
   },
   "devpost:hackout-branchout": {
     "end": "2027-02-01",
